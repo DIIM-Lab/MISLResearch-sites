@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Can a Robot Trust You? A Framework for Mutual Trust in Human-Robot Teamwork | MIS Lab</title>
+    <meta
+      name="description"
+      content="A digital twins-driven framework that builds mutual trust between humans and robots by monitoring both sides of the collaboration in real time."
+    />
+    <meta name="author" content="Junfei Li, Enshen Zhu, Wenjun Lin, Simon X. Yang &amp; Dr. Sheng Yang" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- PROJECT HERO -->
+    <section class="project-hero">
+      <div class="project-hero__container">
+
+        <h1 class="project-hero__title">
+          Can a Robot Trust You? A Framework for Mutual Trust in Human-Robot Teamwork
+        </h1>
+
+        <p class="project-hero__author">
+          By <strong>Junfei Li, Enshen Zhu, Wenjun Lin, Simon X. Yang &amp; Dr. Sheng Yang</strong> · Published in <strong>Journal of Manufacturing Systems</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECT CONTENT -->
+    <main id="main-content" class="project-content">
+      <div class="project-content__container">
+        <!-- FEATURED IMAGE -->
+        <div class="project-content__image">
+          <img src="images/trust/hero.png" alt="Overview of the mutual trust framework integrating human and robotic digital twins" />
+        </div>
+
+
+        <nav class="article-nav" aria-label="On this page">
+          <span class="article-nav__label">On this page</span>
+          <div class="article-nav__links">
+            <a href="#problem">Overview</a><a href="#outcomes">Key Outcomes</a><a href="#applications">Applications</a><a href="#fatigue-aware-planning">Real-World Application: Fatigue-Aware Path Planning</a><a href="#gallery">Gallery</a><a href="#publication">Publication</a>
+          </div>
+        </nav>
+
+
+        <div class="project-prose">
+          <h2 id="problem">The Problem</h2>
+
+<p>As robots become more capable teammates in factories and workplaces, trust becomes the foundation of safe and effective collaboration. But most research on human-robot trust only asks one question: does the human trust the robot? It rarely asks the equally important question: does the robot trust the human?</p>
+
+<p>In reality, human behavior is unpredictable. Fatigue, distraction, unfamiliarity with the system, or unclear intentions can all make a human collaborator less reliable — and a robot that can’t detect these changes will make poor decisions, leading to errors, near misses, or inefficiency. A truly effective human-robot team requires trust to flow in both directions, and to adapt in real time as conditions change on both sides.</p>
+
+<h2 id="solution">Our Solution</h2>
+
+<p>We developed a <strong>mutual trust framework</strong> that uses Digital Twins of both the human and the robot to monitor, model, and maintain trust from both perspectives simultaneously.</p>
+
+<p>A <strong>Human Digital Twin (HDT)</strong> continuously collects data on the worker’s physical state (heart rate, muscle activity), fatigue level, cognitive state, intentions, and actions. A <strong>Robotic Digital Twin (RDT)</strong> mirrors the robot’s battery level, speed, position, and performance history. A shared digital platform fuses this real-time data to compute a trust score in both directions — how much the human trusts the robot, and how much the robot trusts the human — and uses these scores to dynamically adapt robot behavior. When worker fatigue rises, the robot takes over more tasks. When trust is high on both sides, the robot takes the most efficient path. When the system detects an unfamiliar operator, it initiates training.</p>
+
+<h2 id="outcomes">Key Outcomes</h2>
+
+<ul>
+  <li>
+    <p><strong>First mutual trust framework using Digital Twins:</strong> Unlike existing models that treat trust as one-directional, this framework simultaneously monitors trust from the human toward the robot (HTIR) and from the robot toward the human (RTIH), using real-time data from both digital twins.</p>
+  </li>
+  <li>
+    <p><strong>Multiple trust factors on both sides:</strong> The human’s trust in the robot is shaped by battery level, speed consistency, and familiarity. The robot’s trust in the human is shaped by detected fatigue and intention clarity — all monitored continuously and updated in real time.</p>
+  </li>
+  <li>
+    <p><strong>Demonstrated in a path planning case study:</strong> When mutual trust is high, the robot takes the shortest, most efficient path. When trust is low, the robot increases its safety buffer around the human. With active DT-based strategies (rest prompts, speed adaptation, operator training), trust is maintained at a high level throughout the task.</p>
+  </li>
+  <li>
+    <p><strong>Scalable to multi-robot, multi-human environments:</strong> The framework extends to scenarios with multiple robots and multiple human operators working simultaneously, with each robot maintaining and sharing a local trust model.</p>
+  </li>
+  <li>
+    <p><strong>Wide range of services enabled:</strong> The platform supports motion planning, task allocation, safety monitoring, mental workload tracking, and work efficiency optimization — all informed by live mutual trust data.</p>
+  </li>
+</ul>
+
+<h2 id="applications">Applications</h2>
+
+<p>The mutual trust framework is designed for human-centred smart manufacturing and beyond:</p>
+
+<ul>
+  <li>
+    <p><strong>Smart Manufacturing &amp; Assembly Lines:</strong> Robots can continuously adapt task allocation based on a worker’s real-time fatigue and intention data, automatically taking over physically demanding steps when the human is tiring, and yielding control when the human is alert and engaged.</p>
+  </li>
+  <li>
+    <p><strong>Collaborative Path Planning:</strong> Robot navigation paths dynamically adjust based on mutual trust — maintaining a larger safety buffer when either party’s trust is low, and optimizing for efficiency when both sides are operating reliably.</p>
+  </li>
+  <li>
+    <p><strong>Safety-Critical Environments:</strong> In high-risk settings such as construction, logistics, or surgical robotics, the framework can detect early signs of operator impairment and trigger safety interventions before errors occur.</p>
+  </li>
+  <li>
+    <p><strong>Operator Training &amp; Onboarding:</strong> When the system detects that an operator is unfamiliar with the robot, it initiates a targeted training session to build familiarity and raise mutual trust progressively over time.</p>
+  </li>
+</ul>
+
+<h2 id="fatigue-aware-planning">Fatigue-Aware Motion Planning</h2><p>A related study investigates how fatigue-related observations can inform mobile robot routes during collaborative assembly. <a href="../fatigue-aware-motion-planning/">Explore the fatigue-aware motion planning project</a>.</p>
+
+<section class="project-section" id="gallery">
+  <h2>Gallery</h2>
+  <div class="project-gallery">
+
+    <figure class="gallery-diagram">
+      <img src="images/trust/gallery-1.png" alt="Trust-aware path planning diagram showing robot and human paths under different trust conditions" />
+      <figcaption>Fig. 3 — Trust-aware path planning framework. Robot and human positions, trust factors (battery, fatigue, intention, familiarity, speed), the mutual trust model, and the APF-based path planning equations are shown together.</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section class="project-section">
+  <h2>About the Authors</h2>
+  <div class="project-authors">
+
+    <div class="author-card">
+      <div class="author-card__avatar">JL</div>
+      <div><p class="author-card__name">Junfei Li</p><a href="mailto:jli14@uoguelph.ca" class="author-card__email">jli14@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">EZ</div>
+      <div><p class="author-card__name">Enshen Zhu</p><a href="mailto:enshen@uoguelph.ca" class="author-card__email">enshen@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">JB</div>
+      <div><p class="author-card__name">Jasmun Banwait</p><a href="mailto:jbanwait@uoguelph.ca" class="author-card__email">jbanwait@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">DL</div>
+      <div><p class="author-card__name">Da Long</p><a href="mailto:dlong02@uoguelph.ca" class="author-card__email">dlong02@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">SY</div>
+      <div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="project-section" id="publication">
+  <h2>Read the Papers</h2>
+  <p>These two studies together form the trust framework and its real-world application:</p>
+  <div class="project-publications">
+
+
+
+
+<a href="https://doi.org/10.1016/j.jmsy.2025.04.009" class="project-publication" target="_blank" rel="noopener noreferrer">
+
+  <div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14,2 14,8 20,8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /><polyline points="10,9 9,9 8,9" /></svg></div>
+  <div class="project-publication__content"><h4>A novel digital twins-driven mutual trust framework for human–robot collaborations</h4><p>Junfei Li, Enshen Zhu, Wenjun Lin, Simon X. Yang, Sheng Yang · Journal of Manufacturing Systems, 2025</p></div>
+  <span aria-hidden="true">↗</span>
+</a>
+
+
+
+<a href="https://doi.org/10.3390/machines14101165" class="project-publication" target="_blank" rel="noopener noreferrer">
+
+  <div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14,2 14,8 20,8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /><polyline points="10,9 9,9 8,9" /></svg></div>
+  <div class="project-publication__content"><h4>A Novel Neurodynamics-Based Approach to Fatigue-Aware Motion Planning in Human–Robot Collaborative Assembly</h4><p>Junfei Li, Jasmun Banwait, Da Long, Simon X. Yang, Sheng Yang · Machines, 2026, 14(10), 1165</p></div>
+  <span aria-hidden="true">↗</span>
+</a>
+
+
+  </div>
+</section>
+
+
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

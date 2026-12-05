@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Lightweight AI for Human Motion Prediction | MIS Lab</title>
+    <meta
+      name="description"
+      content="A lightweight AI system that predicts human movement with 9% better accuracy while using 9x less computing power than existing methods."
+    />
+    <meta name="author" content="Umair Asim, Enshen Zhu, Sheng Yang" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- PROJECT HERO -->
+    <section class="project-hero">
+      <div class="project-hero__container">
+
+        <h1 class="project-hero__title">
+          Lightweight AI for Human Motion Prediction
+        </h1>
+
+        <p class="project-hero__author">
+          By <strong>Umair Asim, Enshen Zhu &amp; Dr. Sheng Yang</strong> · Accepted in <strong>NPJ Advanced Manufacturing</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECT CONTENT -->
+    <main id="main-content" class="project-content">
+      <div class="project-content__container">
+        <!-- FEATURED IMAGE -->
+        <div class="project-content__image">
+          <img src="images/gatedmlp/hero.png" alt="Gated MLP architecture for human motion prediction" />
+        </div>
+
+
+        <nav class="article-nav" aria-label="On this page">
+          <span class="article-nav__label">On this page</span>
+          <div class="article-nav__links">
+            <a href="#problem">Overview</a><a href="#outcomes">Key Outcomes</a><a href="#applications">Applications</a><a href="#gallery">Gallery</a>
+          </div>
+        </nav>
+
+
+        <div class="project-prose">
+          <h2 id="problem">The Problem</h2>
+
+<p>As robots become more common in factories, warehouses, and hospitals, they need to work safely alongside people. To do this, robots must predict where humans will move next — whether someone is reaching for a tool, walking across a room, or picking up an object.</p>
+
+<p>Current systems that predict human movement are either too slow for real-time use or require expensive, powerful computers. This limits their use in practical settings like manufacturing floors, assistive devices, and self-driving vehicles where split-second decisions matter.</p>
+
+<h2 id="solution">Our Solution</h2>
+
+<p>We developed a simple, lightweight AI system that predicts human body movement up to one second into the future. Unlike existing approaches that use complex, resource-heavy designs, our method uses a streamlined architecture that runs efficiently on standard hardware.</p>
+
+<p>The system analyzes a person’s recent movements — tracking 21 body joints over the past 1.7 seconds — to forecast where they’ll be next. It can also incorporate eye gaze data, since people typically look where they’re about to move.</p>
+
+<h2 id="outcomes">Key Outcomes</h2>
+
+<ul>
+  <li>
+    <p><strong>7.7% More Accurate:</strong> Our system predicts human movement more precisely than the previous best method (70.0mm vs 75.9mm average error)</p>
+  </li>
+  <li>
+    <p><strong>13.3× Lighter:</strong> Uses only 0.14 million parameters compared to 1.86 million — making it practical for real-world deployment</p>
+  </li>
+  <li>
+    <p><strong>3.6× Faster:</strong> Uses 24.8M FLOPS compared to 89.2M, making it suitable for real-time applications on mobile and embedded devices.</p>
+  </li>
+  <li>
+    <p><strong>Real-Time Ready:</strong> The lightweight design enables use on mobile robots, wearable devices, and embedded systems with limited computing power</p>
+  </li>
+  <li>
+    <p><strong>Validated Across People:</strong> Tested on 6 different individuals performing real tasks, proving it works for different body types and movement styles</p>
+  </li>
+</ul>
+
+<h2 id="applications">Applications</h2>
+
+<p>This research can be applied in several areas:</p>
+
+<ul>
+  <li>
+    <p><strong>Manufacturing &amp; Warehouses:</strong> Robots can anticipate worker movements to avoid collisions and coordinate tasks smoothly, improving both safety and efficiency</p>
+  </li>
+  <li>
+    <p><strong>Healthcare &amp; Assistive Robotics:</strong> Mobility aids and rehabilitation robots can better support patients by predicting their intended movements and providing timely assistance</p>
+  </li>
+  <li>
+    <p><strong>Autonomous Vehicles:</strong> Self-driving cars and delivery robots can better predict pedestrian paths, enabling safer navigation in crowded environments</p>
+  </li>
+</ul>
+
+<section class="project-section" id="gallery">
+  <h2>Gallery</h2>
+  <div class="project-gallery">
+
+    <figure class="gallery-diagram">
+      <img src="images/gatedmlp/gallery-1.png" alt="Gated MLP architecture diagram" />
+      <figcaption></figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section class="project-section">
+  <h2>About the Authors</h2>
+  <div class="project-authors">
+
+    <div class="author-card">
+      <div class="author-card__avatar">UA</div>
+      <div><p class="author-card__name">Umair Asim</p><a href="mailto:asimu@uoguelph.ca" class="author-card__email">asimu@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">EZ</div>
+      <div><p class="author-card__name">Enshen Zhu</p><a href="mailto:enshen@uoguelph.ca" class="author-card__email">enshen@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">SY</div>
+      <div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div>
+    </div>
+
+  </div>
+</section>
+
+
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

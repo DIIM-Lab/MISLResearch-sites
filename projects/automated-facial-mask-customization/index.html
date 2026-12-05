@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Automated Facial Mask Customization | MIS Lab</title>
+    <meta name="description" content="A video-based design pipeline for generating personalized facial mask models." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+  <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">Automated Facial Mask Customization</h1><p class="project-hero__author">A video-based design pipeline for generating personalized facial mask models.</p><p class="project-hero__author">Research by Enshen Zhu, Carter Powell, Yunlong Tang, Scott Brandon and Sheng Yang.</p></div></section><main id="main-content" class="project-content"><div class="project-content__container"><figure class="project-content__image"><img src="images/design-pipeline.png" alt="Flowchart of the facial mask model generation process" /></figure><nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav><div class="project-prose"><h2 id="problem">The Problem</h2><p>Facial dimensions vary between people, and general-sized masks may not fit everyone well. Customized design can use personal facial geometry, but conventional approaches can require specialized scanning equipment or manual work.</p><h2 id="methods">Our Approach</h2><p>A short video from a single camera is processed into frames and facial landmarks. Landmark coordinates are aligned across frames to produce a consistent facial dataset, from which a mask contour is constructed. A generative design workflow then creates a digital mask model for fabrication; the presentation describes a manual measurement step for converting scale.</p><h2 id="outcomes">Key Outcomes</h2><p>The research demonstrates a prototype design and fabrication workflow using facial video and additive manufacturing. The presentation identifies further work on reducing manual measurement, testing with more participants, and evaluating air permeability. The project is research on design customization; it does not establish clinical certification or guaranteed protection.</p><section class="project-section" id="gallery"><h2>Gallery</h2><div class="project-gallery"><figure class="gallery-diagram"><img loading="lazy" src="images/mask-model.png" alt="Facial mesh with a generated mask design" /><figcaption>A generated mask model over a facial mesh.</figcaption></figure><figure class="gallery-diagram"><img loading="lazy" src="images/mask-prototype.jpeg" alt="Fabricated facial mask prototype" /><figcaption>A fabricated mask prototype shown in the research presentation.</figcaption></figure></div></section><section class="project-section" id="authors"><h2>About the Authors</h2><div class="project-authors"><div class="author-card"><div class="author-card__avatar">EZ</div><div><p class="author-card__name">Enshen Zhu</p></div></div><div class="author-card"><div class="author-card__avatar">CP</div><div><p class="author-card__name">Carter Powell</p></div></div><div class="author-card"><div class="author-card__avatar">YT</div><div><p class="author-card__name">Yunlong Tang</p></div></div><div class="author-card"><div class="author-card__avatar">SB</div><div><p class="author-card__name">Scott Brandon</p></div></div><div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Sheng Yang</p></div></div></div><p>Contact: <a href="mailto:syang19@uoguelph.ca">syang19@uoguelph.ca</a></p></section><section class="project-section" id="publication"><h2>Read the Paper</h2><div class="project-publications"><a href="https://doi.org/10.1007/s00170-024-13876-2" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true">▤</div><div class="project-publication__content"><h4>A video-based method for supporting automated facial mask customization</h4><p>Enshen Zhu, Carter Powell, Yunlong Tang, Scott Brandon, Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2024</p></div><span aria-hidden="true">↗</span></a></div></section></div></div></main>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

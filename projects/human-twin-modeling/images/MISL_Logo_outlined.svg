@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 110 1430 550" role="img" aria-labelledby="title desc">
+  <title id="title">MISL Black Wordmark with Truly Mirrored Simple PCB Circuit I</title>
+  <desc id="desc">MISL black wordmark with a top-bottom mirrored simplified PCB circuit-styled I, gear icon, and transparent background for light or white surfaces.</desc>
+  <defs>
+    <style>
+      .black {
+        fill: #000000;
+      }
+      .cyan-stroke {
+        fill: none;
+        stroke: #2ee8f2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .word {
+        fill: #000000;
+      }
+    </style>
+  </defs>
+
+  <!-- Transparent background intentionally left empty for use on white/light backgrounds. -->
+
+  <path class="word" d="M185.967 271.363 L333.741 271.363 L390.73 492.621 L447.311 271.363 L594.996 271.363 L594.996 635 L502.971 635 L502.971 357.684 L432.064 635 L348.771 635 L277.992 357.684 L277.992 635 L185.967 635 Z"/>
+
+  <g id="true-mirror-simple-pcb-circuit-i" transform="translate(690 137)">
+    <g transform="translate(62 76)">
+      <g class="black">
+        <rect x="-14" y="-75" width="28" height="34" rx="2"/>
+        <rect x="-14" y="41" width="28" height="34" rx="2"/>
+        <rect x="-75" y="-14" width="34" height="28" rx="2"/>
+        <rect x="41" y="-14" width="34" height="28" rx="2"/>
+        <rect x="-14" y="-75" width="28" height="34" rx="2" transform="rotate(45)"/>
+        <rect x="-14" y="41" width="28" height="34" rx="2" transform="rotate(45)"/>
+        <rect x="-75" y="-14" width="34" height="28" rx="2" transform="rotate(45)"/>
+        <rect x="41" y="-14" width="34" height="28" rx="2" transform="rotate(45)"/>
+        <circle cx="0" cy="0" r="58"/>
+      </g>
+      <circle cx="0" cy="0" r="31" fill="#ffffff"/>
+      <circle class="black" cx="0" cy="0" r="20"/>
+      <circle class="cyan-stroke" cx="0" cy="0" r="30" stroke-width="11"/>
+    </g>
+
+    <rect class="black" x="0" y="163" width="125" height="334"/>
+
+    <g transform="translate(0 163)">
+      <path class="cyan-stroke" d="M32 22V312" stroke-width="5.5"/>
+      <path class="cyan-stroke" d="M93 22V312" stroke-width="5.5"/>
+
+      <path class="cyan-stroke" d="M32 96H62.5V142H93" stroke-width="5"/>
+      <path class="cyan-stroke" d="M32 238H62.5V192H93" stroke-width="5"/>
+
+      <circle cx="32" cy="96" r="11" fill="#000000" stroke="#2ee8f2" stroke-width="5"/>
+      <circle cx="93" cy="142" r="11" fill="#000000" stroke="#2ee8f2" stroke-width="5"/>
+      <circle cx="93" cy="192" r="11" fill="#000000" stroke="#2ee8f2" stroke-width="5"/>
+      <circle cx="32" cy="238" r="11" fill="#000000" stroke="#2ee8f2" stroke-width="5"/>
+
+      <rect x="24" y="21" width="16" height="16" rx="3" fill="#000000" stroke="#2ee8f2" stroke-width="4"/>
+      <rect x="85" y="21" width="16" height="16" rx="3" fill="#000000" stroke="#2ee8f2" stroke-width="4"/>
+      <rect x="24" y="297" width="16" height="16" rx="3" fill="#000000" stroke="#2ee8f2" stroke-width="4"/>
+      <rect x="85" y="297" width="16" height="16" rx="3" fill="#000000" stroke="#2ee8f2" stroke-width="4"/>
+    </g>
+  </g>
+
+  <path class="word" d="M877.611 514.697 L984.52 508 C986.835 525.363 991.548 538.592 998.658 547.688 C1010.234 562.405 1026.77 569.764 1048.268 569.764 C1064.308 569.764 1076.669 566.002 1085.351 558.478 C1094.032 550.953 1098.373 542.231 1098.373 532.309 C1098.373 522.883 1094.239 514.449 1085.971 507.008 C1077.702 499.566 1058.52 492.538 1028.424 485.924 C979.145 474.844 944.005 460.127 923.004 441.772 C901.837 423.416 891.254 400.017 891.254 371.574 C891.254 352.888 896.67 335.235 907.501 318.616 C918.332 301.997 934.621 288.933 956.366 279.425 C978.112 269.916 1007.919 265.162 1045.787 265.162 C1092.255 265.162 1127.684 273.802 1152.075 291.083 C1176.466 308.364 1190.977 335.856 1195.607 373.559 L1089.691 379.76 C1086.88 363.389 1080.968 351.482 1071.956 344.041 C1062.944 336.6 1050.5 332.879 1034.625 332.879 C1021.561 332.879 1011.722 335.649 1005.107 341.189 C998.493 346.728 995.186 353.467 995.186 361.404 C995.186 367.192 997.914 372.401 1003.371 377.031 C1008.663 381.827 1021.23 386.292 1041.074 390.426 C1090.188 401.009 1125.369 411.717 1146.618 422.548 C1167.867 433.379 1183.329 446.815 1193.003 462.856 C1202.677 478.896 1207.514 496.838 1207.514 516.682 C1207.514 539.998 1201.064 561.495 1188.166 581.174 C1175.268 600.852 1157.243 615.776 1134.092 625.946 C1110.941 636.116 1081.754 641.201 1046.531 641.201 C984.685 641.201 941.856 629.295 918.043 605.482 C894.231 581.67 880.753 551.408 877.611 514.697 Z"/>
+  <path class="word" d="M1267.207 271.363 L1379.572 271.363 L1379.572 545.455 L1554.941 545.455 L1554.941 635 L1267.207 635 Z"/>
+</svg>

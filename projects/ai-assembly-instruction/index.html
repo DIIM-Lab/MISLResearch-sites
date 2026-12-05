@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AI for Assembly Instruction | MIS Lab</title>
+    <meta name="description" content="Research on object recognition, assembly tracking, progress monitoring, and interactive instructions." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+    <style>.project-hero__title { line-height: 1.18; text-wrap: balance; }</style>
+
+  <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">AI for Assembly Instruction</h1>
+        <p class="project-hero__author">Developing a research direction that connects object recognition, assembly tracking, progress monitoring, and interactive instructions.</p>
+      </div></section>
+    <main id="main-content" class="project-content">
+      <div class="project-content__container">
+        <figure class="project-content__image">
+          <img src="images/ai-assembly-instruction/dataset-examples.png" alt="Examples of keyboards and a hand from the related assembly perception dataset" />
+        </figure>
+        <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#overview">Overview</a><a href="#related">Related research</a><a href="#outcomes">Outcomes</a><a href="#direction">Research direction</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav>
+        <div class="project-prose">
+          <h2 id="overview">The Project</h2>
+          <p>Assembly involves identifying components, understanding how they are put together, and knowing which steps have been completed. This project explores how AI-supported instructions and visual perception can help make that information available during assembly.</p>
+          <p>The current research establishes a perception foundation by recognizing components and human features. Future work will investigate how recognized objects are assembled, how assembly activities can be tracked, and how progress can be monitored to support interactive instructions.</p>
+          <h2 id="related">Related Research: Assembly Perception</h2>
+          <p>Assembly workspaces contain components and human features that may be partially obscured or viewed under changing lighting and configurations. The related study examines whether combining detectors improves recognition in these conditions.</p>
+          <p>The authors compare an all-in-one YOLO model, grouped models, and an ensemble of three YOLOv8m detectors. The ensemble combines predictions using confidence-weighted non-maximum suppression and majority-vote aggregation. The evaluation uses an annotated dataset of approximately 17,000 images of keyboard components and human features.</p>
+          <h2 id="outcomes">Key Outcomes</h2>
+          <ul><li><p><strong>Multi-object perception:</strong> The study considers both assembly components and human features, including hands and faces.</p></li><li><p><strong>Ensemble evaluation:</strong> The manuscript reports that the ensemble outperformed the compared configurations on its study dataset. This result evaluates object detection; assembly tracking and progress monitoring remain future research.</p></li></ul>
+          <h2 id="direction">Research Direction</h2>
+          <p>The current detection study focuses on recognizing objects and human features. Building on this foundation, the research direction connects three areas:</p>
+          <ul>
+            <li><p><strong>Object recognition:</strong> Identify components and human features in the assembly workspace.</p></li>
+            <li><p><strong>Assembly tracking:</strong> Investigate how recognized objects are handled and assembled as work progresses.</p></li>
+            <li><p><strong>Progress monitoring:</strong> Explore ways to determine which assembly activities have been completed and support interactive instructions.</p></li>
+          </ul>
+          <p>Assembly tracking and progress monitoring are planned directions for future publications; they are not evaluated in the current detection study.</p>
+          <section class="project-section" id="gallery"><h2>Related Research Gallery</h2><p>Figures from the ensemble-learning study illustrate its dataset, model configurations, and example detections.</p><div class="project-gallery">
+            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/dataset-examples.png" alt="Keyboard and hand images from the assembly perception dataset" /><figcaption>Fig. 1 — Examples of training dataset images.</figcaption></figure>
+            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/detector-configurations.jpg" alt="Flow charts comparing all-in-one, grouped, and ensemble detector configurations" /><figcaption>Fig. 2 — All-in-one, grouped, and ensemble model configurations.</figcaption></figure>
+            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/ensemble-detection.png" alt="Example keyboard image with object detection bounding boxes" /><figcaption>Fig. 3 — Example ensemble detection results on a keyboard.</figcaption></figure>
+          </div></section>
+          <section class="project-section" id="demonstration"><h2>Assembly Instruction Demonstration</h2><p>Explore the interactive assembly instruction demonstration:</p><p><a href="https://youtu.be/E_SfK_zN75Q" target="_blank" rel="noopener noreferrer">Watch LLM for Interactive Assembly Instructions</a></p></section>
+          <section class="project-section" id="authors"><h2>Related Paper Authors</h2><p>The related detection study was authored at the Department of Mechanical Engineering, University of Guelph.</p><div class="project-authors">
+            <div class="author-card"><div class="author-card__avatar">SK</div><div><p class="author-card__name">Syad Khwajazada</p></div></div>
+            <div class="author-card"><div class="author-card__avatar">AN</div><div><p class="author-card__name">Alireza Naseri</p></div></div>
+            <div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div></div>
+          </div></section>
+          <section class="project-section" id="publication"><h2>Related Publication</h2><p>The following conference paper describes the assembly perception research:</p><div class="project-publications"><div class="project-publication"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Ensemble learning-based multi-object detection in assembly production</h4><p>Syad Khwajazada, Alireza Naseri and Sheng Yang · CSME-CFDSC-CSR 2026</p></div></div></div></section>
+        </div>
+      </div>
+    </main>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

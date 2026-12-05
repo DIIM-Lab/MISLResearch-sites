@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Screw Detection and Localization | MIS Lab</title>
+    <meta name="description" content="Vision-based screw detection and localization for robotic disassembly." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+  <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">Screw Detection and Localization</h1>
+        <p class="project-hero__author">Computer vision for detecting fasteners and refining their positions for robotic disassembly of electric vehicle batteries.</p>
+        <p class="project-hero__author">Research by <strong>Alireza Naseri</strong>, <strong>Syad Khwajazada</strong>, and <strong>Dr. Sheng Yang</strong> across two studies in <strong>The International Journal of Advanced Manufacturing Technology</strong>.</p>
+      </div></section>
+    <main id="main-content" class="project-content">
+      <div class="project-content__container">
+        <figure class="project-content__image">
+          <img src="images/screw-detection-study.png" alt="Faster R-CNN and YOLO detecting screws on an electric vehicle battery" />
+
+        </figure>
+        <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#authors">Authors</a><a href="#publication">Publications</a></div></nav>
+        <div class="project-prose">
+          <h2 id="problem">The Problem</h2>
+          <p>Automated battery disassembly starts with finding the fasteners that hold a pack together. A robot must then align its tool with each screw. Reflections, changing illumination, different screw types and unfamiliar battery designs can make detection unreliable and shift the estimated screw center away from the true position.</p>
+          <h2 id="methods">Our Approach</h2>
+          <p>The detection study compares YOLOv11l and Faster R-CNN using laptop screw images and a custom EV battery screw dataset. It evaluates baseline detection, sensitivity to changes in image quality and lighting, and the effect of fine-tuning on battery-specific images.</p>
+          <p>The localization study builds on detection with a coarse-to-fine pipeline. YOLO identifies a screw region, the Segment Anything Model (SAM) produces a segmentation mask, and a residual refinement network learns a correction to the mask-based center estimate. The corrected position can support more precise robotic tool alignment.</p>
+          <h2 id="outcomes">Key Outcomes</h2>
+          <ul>
+            <li><p><strong>Detection trade-offs:</strong> Faster R-CNN achieved higher accuracy on the fine-tuned test set, while YOLOv11l was more robust to changes in lighting and contrast. The results help inform detector selection for different operating conditions.</p></li>
+            <li><p><strong>More precise localization:</strong> On the localization study's industrial proxy dataset, residual refinement reduced mean localization error by 25.6% relative to the SAM-based baseline. This result was obtained on the study dataset and is not a guarantee of performance on every battery design.</p></li>
+          </ul>
+          <section class="project-section" id="gallery">
+            <h2>Gallery</h2><div class="project-gallery">
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/detector-comparison-laptop.png" alt="YOLO and Faster R-CNN detection results on a laptop screw image" /></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/localization-pipeline.jpg" alt="Three-stage screw localization pipeline using object detection, segmentation and residual refinement" /><figcaption>Localization study, Fig. 1: the coarse-to-fine screw center localization pipeline.</figcaption></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-network.jpg" alt="Residual refinement network and its correction of a segmented screw center" /><figcaption>Localization study, Fig. 2: residual refinement network and center correction.</figcaption></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-example.jpg" alt="Screw center estimates before and after refinement compared with the ground truth" /><figcaption>Localization study, Fig. 4: the SAM centroid, refined center and ground-truth center on a test sample.</figcaption></figure>
+            </div>
+          </section>
+          <section class="project-section" id="demonstration"><h2>Demonstration</h2><p>See the screw detection and localization research in action:</p><p><a href="https://youtu.be/bYtTCJcJUSs" target="_blank" rel="noopener noreferrer">Watch the demonstration</a></p></section>
+          <section class="project-section" id="authors">
+            <h2>About the Authors</h2>
+            <p>These studies were conducted at the Department of Mechanical Engineering, University of Guelph. Syad Khwajazada is a co-author of the comparative detection study.</p>
+            <div class="project-authors">
+              <div class="author-card"><div class="author-card__avatar">AN</div><div><p class="author-card__name">Alireza Naseri</p><a href="mailto:naseri@uoguelph.ca" class="author-card__email">naseri@uoguelph.ca</a></div></div>
+              <div class="author-card"><div class="author-card__avatar">SK</div><div><p class="author-card__name">Syad Khwajazada</p></div></div>
+              <div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div></div>
+            </div>
+          </section>
+          <section class="project-section" id="publication"><h2>Read the Papers</h2><p>Explore the methods and results in the two research papers:</p><div class="project-publications">
+            <a href="https://doi.org/10.1007/s00170-026-19671-5" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Coarse-to-fine screw localization for robotic disassembly using residual refinement</h4><p>Alireza Naseri and Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2026</p></div><span aria-hidden="true">↗</span></a>
+            <a href="https://doi.org/10.1007/s00170-026-17984-z" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Comparative analysis of YOLO and Faster R-CNN models for EV battery screw detection</h4><p>Alireza Naseri, Syad Khwajazada and Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2026</p></div><span aria-hidden="true">↗</span></a>
+          </div></section>
+        </div>
+      </div>
+    </main>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

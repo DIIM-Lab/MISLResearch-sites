@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Human Digital Twin: Modelling &amp; Simulation Review | MIS Lab</title>
+    <meta
+      name="description"
+      content="A comprehensive review of human modelling and simulation methods, tools, and frameworks for building Human Digital Twins."
+    />
+    <meta name="author" content="Enshen Zhu, Sheng Yang" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- PROJECT HERO -->
+    <section class="project-hero">
+      <div class="project-hero__container">
+
+        <h1 class="project-hero__title">
+          Building a Digital Copy of You: The Human Digital Twin
+        </h1>
+
+        <p class="project-hero__author">
+          By <strong>Enshen Zhu &amp; Dr. Sheng Yang</strong> · Published in <strong>Journal of Industrial Information Integration</strong>
+        </p>
+      </div>
+    </section>
+
+    <!-- PROJECT CONTENT -->
+    <main id="main-content" class="project-content">
+      <div class="project-content__container">
+        <!-- FEATURED IMAGE -->
+        <div class="project-content__image">
+          <img src="images/modeling/hero.png" alt="Conceptual framework of HDT modelling and simulation" />
+        </div>
+
+
+        <nav class="article-nav" aria-label="On this page">
+          <span class="article-nav__label">On this page</span>
+          <div class="article-nav__links">
+            <a href="#problem">Overview</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#applications">Applications</a><a href="#tools">Tools</a><a href="#publication">Publication</a>
+          </div>
+        </nav>
+
+
+        <div class="project-prose">
+          <h2 id="problem">The Problem</h2>
+
+<p>Imagine if a doctor could test a new treatment on a digital copy of you before touching your body. Or if a factory robot could predict exactly how tired a worker is — and automatically take over the harder tasks. These possibilities depend on one key technology: a Human Digital Twin (HDT), a detailed, personalized digital representation of an individual that mirrors their physical, mental, and social characteristics in real time.</p>
+
+<p>The challenge is that creating such a digital copy is enormously complex. Humans move, feel, think, and interact in ways that are difficult to capture, model, and simulate. While previous research has explored what an HDT should be, there has been no comprehensive guide on <em>how</em> to actually build one — what data to collect, how to process it, and which tools to use.</p>
+
+<h2 id="our-solution">Our Solution</h2>
+
+<p>This study provides the first focused, comprehensive review of Human Digital Twin modelling and simulation. Rather than discussing HDT at a conceptual level, it dives into the technical details of how to construct one — from collecting data off a person’s body, to building digital models, to running realistic simulations.</p>
+
+<p>The review proposes a five-layer framework for organizing all the information an HDT needs: a <strong>Physical layer</strong> (body measurements, heart rate, blood pressure), a <strong>Perception layer</strong> (how a person senses their environment), a <strong>Cognition layer</strong> (how they think and make decisions), an <strong>Action layer</strong> (their voluntary and involuntary movements), and a <strong>Social layer</strong> (their relationships and interactions with others). It also introduces a practical checklist for researchers and engineers to follow when building an HDT.</p>
+
+<h2 id="outcomes">Key Outcomes</h2>
+
+<ul>
+  <li>
+    <p><strong>A unified five-layer HDT information model:</strong> A clear, function-driven framework that organizes all human data into five layers — physical, perception, cognition, action, and social — making HDT design simpler and more consistent.</p>
+  </li>
+  <li>
+    <p><strong>A comprehensive modelling and simulation checklist:</strong> Step-by-step guidance on what data to collect, how to process it, and which tools to use for each type of human simulation (motion, emotion, intention, trust, collaboration, and more).</p>
+  </li>
+  <li>
+    <p><strong>A complete review of HDT tools and software:</strong> From medical simulation platforms (OpenSim, AnyBody) and ergonomic tools (Siemens Jack) to game engines (Unity, Unreal Engine 5) and AI-driven physics tools (MaskedMimic), with clear comparisons of their strengths and limitations.</p>
+  </li>
+  <li>
+    <p><strong>A real-world case study in human-robot collaboration:</strong> Demonstrates how the five-layer HDT and its metamodels can enable a robot to automatically assist, slow down, or pause based on a worker’s fatigue, posture risk, and stress levels — all inferred from real-time human data.</p>
+  </li>
+  <li>
+    <p><strong>A staged roadmap for future HDT development:</strong> Outlines a short-term, mid-term, and long-term path from today’s digital shadows to fully real-time, bidirectional human digital twins.</p>
+  </li>
+</ul>
+
+<section class="project-section" id="gallery">
+  <h2>Gallery</h2>
+  <div class="project-gallery">
+
+    <figure class="gallery-diagram">
+      <img src="images/modeling/gallery-1.png" alt="Evolution of human modelling and simulation from physical models to digital twins" />
+      <figcaption>Fig. 9 — Conceptual framework of HDT modelling and simulation</figcaption>
+    </figure>
+
+    <figure class="gallery-diagram">
+      <img src="images/modeling/gallery-2.png" alt="Digital twin-driven human-robot collaboration framework" />
+      <figcaption>Fig. 7 — Digital twin-driven human–robot collaboration framework, showing the HDT and Robot Digital Twin working together.</figcaption>
+    </figure>
+
+    <figure class="gallery-diagram">
+      <img src="images/modeling/gallery-3.png" alt="Roadmap for future Human Digital Twin development" />
+      <figcaption>Fig. 8 — Staged roadmap for future HDT development: from high-resolution digital shadows to real-time bidirectional twins.</figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<h2 id="applications">Applications</h2>
+
+<p>Human Digital Twin technology has wide-ranging real-world applications:</p>
+
+<ul>
+  <li>
+    <p><strong>Smart Manufacturing &amp; Robotics:</strong> HDTs allow robots to continuously monitor a worker’s fatigue, posture, and intentions — automatically adjusting their speed, task allocation, and safety behaviour in real time to prevent injury and improve efficiency.</p>
+  </li>
+  <li>
+    <p><strong>Medical Healthcare:</strong> Personalized digital replicas of patients can simulate how an individual responds to a treatment or drug before it is administered, and continuously monitor health conditions using wearable sensors to detect early warning signs.</p>
+  </li>
+  <li>
+    <p><strong>Ergonomic Product Design:</strong> Engineers can use HDTs to evaluate how different people interact with a product or workspace in simulation, before building a physical prototype — reducing cost and improving comfort and usability.</p>
+  </li>
+  <li>
+    <p><strong>Autonomous Driving:</strong> A Driver Digital Twin can monitor attention, drowsiness, emotion, and intention in real time, enabling self-driving systems to better understand and support the human driver.</p>
+  </li>
+  <li>
+    <p><strong>Sports &amp; Fitness:</strong> Personalized digital models can track athletic performance, predict injury risk, and recommend individualized training plans by continuously monitoring body metrics and movement patterns.</p>
+  </li>
+</ul>
+
+<h2 id="tools">Tools</h2>
+
+<p>As part of this research, a supporting interactive tool has been developed to help researchers and engineers explore human body modelling:</p>
+
+<div class="project-tool">
+<a href="https://ez26ai.github.io/smplx-viewer/" target="_blank" rel="noopener noreferrer" class="tool-card">
+  <div class="tool-card__preview"><img src="images/modeling/tool.png" alt="SMPL-X Viewer — interactive 3D parametric human body explorer" /></div>
+  <div class="tool-card__body">
+    <p class="tool-card__name">SMPL-X Viewer</p>
+    <p class="tool-card__desc">SMPL-X is a parametric 3D human body model that jointly parametrizes body shape, pose, and facial expressions, enabling the representation of diverse human body configurations. This interactive viewer lets users visualize the model in real time and explore how changes in shape, pose, and facial-expression parameters affect its geometric representation — making it a practical tool for understanding and prototyping HDT body models.</p>
+    <span class="tool-card__link">Open SMPL-X Viewer ↗</span>
+  </div>
+</a>
+</div>
+
+<section class="project-section">
+  <h2>About the Authors</h2>
+  <div class="project-authors">
+
+    <div class="author-card">
+      <div class="author-card__avatar">EZ</div>
+      <div><p class="author-card__name">Enshen Zhu</p><a href="mailto:enshen@uoguelph.ca" class="author-card__email">enshen@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">SY</div>
+      <div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="project-section" id="publication">
+  <h2>Read the Paper</h2>
+  <p>Interested in the technical details? Read the full research paper:</p>
+  <div class="project-publications">
+
+
+
+
+<a href="https://doi.org/10.1016/j.jii.2025.100975" class="project-publication" target="_blank" rel="noopener noreferrer">
+
+  <div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14,2 14,8 20,8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /><polyline points="10,9 9,9 8,9" /></svg></div>
+  <div class="project-publication__content"><h4>Towards human digital twin: Reviewing human modelling and simulation</h4><p>Enshen Zhu, Sheng Yang · Journal of Industrial Information Integration, 2025</p></div>
+  <span aria-hidden="true">↗</span>
+</a>
+
+
+  </div>
+</section>
+
+
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Fatigue-Aware Motion Planning | MIS Lab</title>
+    <meta name="description" content="Neurodynamics-based fatigue-aware motion planning for human–robot collaborative assembly." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+  <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">Fatigue-Aware Motion Planning for Human–Robot Assembly</h1><p class="project-hero__author">Using human fatigue information to adapt mobile robot paths during collaborative assembly.</p><p class="project-hero__author">Research by Junfei Li, Jasmun Banwait, Da Long, Simon X. Yang, and Sheng Yang.</p></div></section>
+<main id="main-content" class="project-content"><div class="project-content__container"><figure class="project-content__image"><img src="images/fatigue-paths.png" alt="Robot paths around a human work region and an obstacle under different conditions" /></figure>
+<nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav><div class="project-prose">
+<h2 id="problem">The Problem</h2><p>In collaborative assembly, mobile robots and people may share constrained spaces. A fixed clearance around a human work area cannot reflect changes in a worker’s state or the available space. This research investigates how fatigue-related information can inform a robot’s choice of route.</p>
+<h2 id="methods">Our Approach</h2><p>The framework constructs a vision-derived fatigue-related index from observed eye and mouth behaviors. It incorporates that index into a bio-inspired neural network, shaping an inhibitory field around the human work region. A nonholonomic connection strategy accounts for the mobile robot’s movement constraints when generating a path.</p>
+<h2 id="outcomes">Key Outcomes</h2><p>In simulations and real-world experiments, the planner used a narrow passage in low-fatigue conditions and chose a detour with greater clearance in high-fatigue conditions. These results demonstrate the behavior in the tested scenarios; the study does not establish safety performance for every workplace or operating condition.</p>
+<section class="project-section" id="authors"><h2>About the Authors</h2><p>The study was conducted by researchers affiliated with Lakehead University and the University of Guelph.</p><div class="project-authors"><div class="author-card"><div class="author-card__avatar">JL</div><div><p class="author-card__name">Junfei Li</p></div></div><div class="author-card"><div class="author-card__avatar">JB</div><div><p class="author-card__name">Jasmun Banwait</p></div></div><div class="author-card"><div class="author-card__avatar">DL</div><div><p class="author-card__name">Da Long</p></div></div><div class="author-card"><div class="author-card__avatar">XY</div><div><p class="author-card__name">Simon X. Yang</p></div></div><div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Sheng Yang</p></div></div></div><p>Contact: <a href="mailto:syang19@uoguelph.ca">syang19@uoguelph.ca</a></p></section>
+<section class="project-section" id="publication"><h2>Read the Paper</h2><div class="project-publications"><a href="https://doi.org/10.3390/machines14101165" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true">▤</div><div class="project-publication__content"><h4>A Novel Neurodynamics-Based Approach to Fatigue-Aware Motion Planning in Human–Robot Collaborative Assembly</h4><p>Junfei Li, Jasmun Banwait, Da Long, Simon X. Yang, and Sheng Yang · Machines, 2026</p></div><span aria-hidden="true">↗</span></a></div></section></div></div></main>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
