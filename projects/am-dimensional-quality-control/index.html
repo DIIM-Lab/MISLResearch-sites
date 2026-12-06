@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Dimensional Quality Monitoring and Inverse Process Design | MIS Lab</title>
+    <meta name="description" content="Measuring layer-wise deviations and selecting feasible parameters for dimensional accuracy." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/project.css" />
+
+
+  <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+</head>
+  <body>
+    <!-- NAVIGATION -->
+    <nav class="nav">
+      <div class="nav__container">
+        <a href="https://mislab.ca/" class="nav__logo">
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__links" id="primary-navigation">
+          
+          <li><a href="mailto:syang19@uoguelph.ca" class="nav__link">Contact</a></li>
+          <li>
+            <a
+              href="https://mislab.ca/"
+              target="_blank" rel="noopener noreferrer"
+              class="nav__link"
+              >MIS Lab</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../additive-manufacturing/#process-projects">&#8592; Additive Manufacturing hub</a><a href="../../digital-twin/#process-projects">&#8592; Digital Twin hub</a></nav><h1 class="project-hero__title">Dimensional Quality Monitoring and Inverse Process Design</h1><p class="project-hero__author">Measuring layer-wise deviations and selecting feasible parameters for dimensional accuracy.</p></div></section><main id="main-content" class="project-content"><div class="project-content__container"><figure class="project-content__image"><img src="images/quality-framework.png" alt="Layer-wise imaging and data collection setup for fused filament fabrication." /></figure><nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#overview">Overview</a><a href="#approach">Approach</a><a href="#findings">Findings</a><a href="#figures">Figures</a><a href="#publications">Publications</a></div></nav><div class="project-prose"><h2 id="overview">Overview</h2><p>Dimensional errors in extrusion-based additive manufacturing can accumulate across layers and compromise part quality. This project combines structured quality data collection with data-driven parameter selection, addressing polymer fused filament fabrication (FFF) and ceramic direct ink writing (DIW) as distinct applications.</p><h2 id="approach">Research approach</h2><p>In FFF, calibrated layer images are compared with G-code-derived references to measure dimensional deviations and build a dataset for predictive models. In a separate DIW study, a generative inverse model, gradient-based refinement and a printability classifier propose feasible process settings for a target line width; forward-model optimization methods provide comparison baselines.</p><p>Ongoing work investigates few-shot transfer learning to adapt inverse parameter design across related composite and catalyst ink formulations with limited new data.</p><h2 id="findings">Findings and scope</h2><p>The FFF study demonstrates a repeatable imaging and analysis pipeline and evaluates models on the collected data. The DIW study physically validates selected parameter sets for a bentonite-cellulose slurry and compares accuracy and runtime. Results are specific to the materials, machines and settings studied; the inverse method does not require in-process sensing at inference.</p><section class="project-section" id="figures"><h2>Research figures</h2><div class="project-gallery"><figure class="gallery-diagram"><a href="images/quality-framework.png"><img loading="lazy" src="images/quality-framework.png" alt="Layer-wise imaging and data collection setup for fused filament fabrication." /></a><figcaption>Synchronized printing and image-data collection. Haseltalab, Ehteshamfar and Yang (2025), Fig. 3. Select the image to enlarge.</figcaption></figure><figure class="gallery-diagram"><a href="images/inverse-validation.png"><img loading="lazy" src="images/inverse-validation.png" alt="Printed samples and dimensional validation results from inverse parameter design." /></a><figcaption>Experimental validation of inverse parameter selection. Haseltalab, Dutta and Yang (2026), Fig. 9. Select the image to enlarge.</figcaption></figure></div></section><section class="project-section" id="publications"><h2>Publications</h2><div class="project-publications"><a href="https://doi.org/10.1007/s00170-025-16429-3" target="_blank" rel="noopener noreferrer" class="project-publication"><div class="project-publication__icon" aria-hidden="true">&#9636;</div><div class="project-publication__content"><h4>Standardizing the Data Collection Framework for Additive Manufacturing Quality Prediction: A Dimensional Accuracy Case Study</h4><p>Vahid Haseltalab, Mohammad Vahid Ehteshamfar and Sheng Yang &middot; The International Journal of Advanced Manufacturing Technology, 2025</p></div><span aria-hidden="true">&#8599;</span></a><a href="https://doi.org/10.1016/j.compind.2026.104520" target="_blank" rel="noopener noreferrer" class="project-publication"><div class="project-publication__icon" aria-hidden="true">&#9636;</div><div class="project-publication__content"><h4>Data-Driven Inverse Parameter Design for Stable Dimensional Control in Extrusion-Based Additive Manufacturing</h4><p>Vahid Haseltalab, Animesh Dutta and Sheng Yang &middot; Computers in Industry, 2026</p></div><span aria-hidden="true">&#8599;</span></a><div class="project-publication"><div class="project-publication__icon" aria-hidden="true">&#9636;</div><div class="project-publication__content"><h4>Few-shot transfer learning for inverse process design across related composite inks in extrusion-based 3D printing</h4><p>Vahid Haseltalab, Sevda Fathipour, Animesh Dutta and Sheng Yang &middot; Under review</p></div></div></div></section></div></div></main>
+    <!-- FOOTER -->
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="../../additive-manufacturing/#process-projects">&#8592; Additive Manufacturing hub</a><a href="../../digital-twin/#process-projects">&#8592; Digital Twin hub</a></nav>
+    <footer class="footer">
+      <div class="footer__content">
+        <div class="footer__logo">
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+        </div>
+        <div class="footer__links">
+          <a
+            href="https://mislab.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >MIS Lab</a
+          >
+          <a
+            href="https://www.youtube.com/channel/UCh6oN-DiD9h4lSHXrCd7Ccg"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >YouTube Channel</a
+          >
+          <a
+            href="https://www.uoguelph.ca/engineering/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >College of Engineering</a
+          >
+          <a
+            href="https://www.uoguelph.ca/"
+            target="_blank" rel="noopener noreferrer"
+            class="footer__link"
+            >University of Guelph</a
+          >
+        </div>
+        <div class="footer__copy">
+          © 2026 Manufacturing and Intelligent Systems Lab. University
+          of Guelph.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
