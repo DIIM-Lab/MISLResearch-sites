@@ -19,12 +19,23 @@
       rel="stylesheet"
     />
 
+    <meta name="analytics-measurement-id" content="" />
+
     <!-- Styles -->
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/project.css" />
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
+<style>
+.project-hero__summary { max-width: 65ch; margin: 0 0 1rem; color: #e2e8f0; font-size: 1.05rem; }
+.resource-quick-links { display:flex; flex-wrap:wrap; gap:.65rem; margin:0 0 2rem; }
+.resource-quick-links a { display:inline-flex; align-items:center; min-height:44px; padding:.65rem 1rem; border:1px solid #bad6e3; border-radius:8px; color:#08668b; background:#f4fafc; font-weight:700; font-size:.9rem; }
+.resource-quick-links a:hover { background:#e5f5fa; }
+.resource-details { padding:1rem 1.25rem; border:1px solid #d8e2ea; border-top:0; border-radius:0 0 12px 12px; background:#f8fafc; }
+.resource-details p { margin:0 0 .75rem; } .resource-code-link { color:#08769c; font-weight:700; text-decoration:underline; }
+@media(max-width:600px) { .resource-quick-links a { flex:1 1 auto; justify-content:center; } }
+</style>
 </head>
   <body>
     <!-- NAVIGATION -->
@@ -60,6 +71,7 @@
           Building a Digital Copy of You: The Human Digital Twin
         </h1>
 
+        <p class="project-hero__summary">A review of the models, data and simulation methods used to develop human digital twins.</p>
         <p class="project-hero__author">
           By <strong>Enshen Zhu &amp; Dr. Sheng Yang</strong> · Published in <strong>Journal of Industrial Information Integration</strong>
         </p>
@@ -69,6 +81,11 @@
     <!-- PROJECT CONTENT -->
     <main id="main-content" class="project-content">
       <div class="project-content__container">
+        <nav class="resource-quick-links" aria-label="Project resources">
+          <a href="#publication">Read paper</a>
+          <a href="https://ez26ai.github.io/smplx-viewer/" target="_blank" rel="noopener noreferrer" data-resource-type="demo" data-resource-id="smplx-viewer" data-resource-location="quick_links">Open viewer &#8599;</a>
+          <a href="https://github.com/ez26ai/smplx-viewer" target="_blank" rel="noopener noreferrer" data-resource-type="repository" data-resource-id="smplx-viewer-code" data-resource-location="quick_links">View code &#8599;</a>
+        </nav>
         <!-- FEATURED IMAGE -->
         <div class="project-content__image">
           <img src="images/modeling/hero.png.display.webp" alt="Conceptual framework of HDT modelling and simulation" decoding="async">
@@ -78,19 +95,19 @@
         <nav class="article-nav" aria-label="On this page">
           <span class="article-nav__label">On this page</span>
           <div class="article-nav__links">
-            <a href="#problem">Overview</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#applications">Applications</a><a href="#tools">Tools</a><a href="#publication">Publication</a>
+            <a href="#problem">Overview</a><a href="#our-solution">Approach</a><a href="#outcomes">Outcomes</a><a href="#applications">Applications</a><a href="#tools">Tools, Code and Data</a><a href="#gallery">Gallery</a><a href="#publication">Publication</a><a href="#authors">People</a>
           </div>
         </nav>
 
 
         <div class="project-prose">
-          <h2 id="problem">The Problem</h2>
+          <h2 id="problem">Overview</h2>
 
 <p>Imagine if a doctor could test a new treatment on a digital copy of you before touching your body. Or if a factory robot could predict exactly how tired a worker is — and automatically take over the harder tasks. These possibilities depend on one key technology: a Human Digital Twin (HDT), a detailed, personalized digital representation of an individual that mirrors their physical, mental, and social characteristics in real time.</p>
 
 <p>The challenge is that creating such a digital copy is enormously complex. Humans move, feel, think, and interact in ways that are difficult to capture, model, and simulate. While previous research has explored what an HDT should be, there has been no comprehensive guide on <em>how</em> to actually build one — what data to collect, how to process it, and which tools to use.</p>
 
-<h2 id="our-solution">Our Solution</h2>
+<h2 id="our-solution">Research Approach</h2>
 
 <p>This study provides the first focused, comprehensive review of Human Digital Twin modelling and simulation. Rather than discussing HDT at a conceptual level, it dives into the technical details of how to construct one — from collecting data off a person’s body, to building digital models, to running realistic simulations.</p>
 
@@ -116,27 +133,7 @@
   </li>
 </ul>
 
-<section class="project-section" id="gallery">
-  <h2>Gallery</h2>
-  <div class="project-gallery">
 
-    <figure class="gallery-diagram">
-      <img src="images/modeling/gallery-1.png" alt="Evolution of human modelling and simulation from physical models to digital twins" decoding="async" loading="lazy">
-      <figcaption>Fig. 9 — Conceptual framework of HDT modelling and simulation</figcaption>
-    </figure>
-
-    <figure class="gallery-diagram">
-      <img src="images/modeling/gallery-2.png.display.webp" alt="Digital twin-driven human-robot collaboration framework" decoding="async" loading="lazy">
-      <figcaption>Fig. 7 — Digital twin-driven human–robot collaboration framework, showing the HDT and Robot Digital Twin working together.</figcaption>
-    </figure>
-
-    <figure class="gallery-diagram">
-      <img src="images/modeling/gallery-3.png.display.webp" alt="Roadmap for future Human Digital Twin development" decoding="async" loading="lazy">
-      <figcaption>Fig. 8 — Staged roadmap for future HDT development: from high-resolution digital shadows to real-time bidirectional twins.</figcaption>
-    </figure>
-
-  </div>
-</section>
 
 <h2 id="applications">Applications</h2>
 
@@ -160,12 +157,12 @@
   </li>
 </ul>
 
-<h2 id="tools">Tools</h2>
+<h2 id="tools">Tools, Code and Data</h2>
 
 <p>As part of this research, a supporting interactive tool has been developed to help researchers and engineers explore human body modelling:</p>
 
 <div class="project-tool">
-<a href="https://ez26ai.github.io/smplx-viewer/" target="_blank" rel="noopener noreferrer" class="tool-card">
+<a href="https://ez26ai.github.io/smplx-viewer/" target="_blank" rel="noopener noreferrer" class="tool-card" data-resource-type="demo" data-resource-id="smplx-viewer" data-resource-location="resources">
   <div class="tool-card__preview"><img src="images/modeling/tool.png.display.webp" alt="SMPL-X Viewer — interactive 3D parametric human body explorer" decoding="async"></div>
   <div class="tool-card__body">
     <p class="tool-card__name">SMPL-X Viewer</p>
@@ -173,24 +170,35 @@
     <span class="tool-card__link">Open SMPL-X Viewer ↗</span>
   </div>
 </a>
+<div class="resource-details">
+  <p><strong>Availability:</strong> Browser-based viewer; users provide their own SMPL-X model file under the model's separate license.</p>
+  <a class="resource-code-link" href="https://github.com/ez26ai/smplx-viewer" target="_blank" rel="noopener noreferrer" data-resource-type="repository" data-resource-id="smplx-viewer-code" data-resource-location="resources">View source code and setup instructions &#8599;</a>
+</div>
 </div>
 
-<section class="project-section">
-  <h2>About the Authors</h2>
-  <div class="project-authors">
+<section class="project-section" id="gallery">
+  <h2>Gallery</h2>
+  <div class="project-gallery">
 
-    <div class="author-card">
-      <div class="author-card__avatar">EZ</div>
-      <div><p class="author-card__name">Enshen Zhu</p><a href="mailto:enshen@uoguelph.ca" class="author-card__email">enshen@uoguelph.ca</a></div>
-    </div>
+    <figure class="gallery-diagram">
+      <img src="images/modeling/gallery-1.png" alt="Evolution of human modelling and simulation from physical models to digital twins" decoding="async" loading="lazy">
+      <figcaption>Fig. 9 — Conceptual framework of HDT modelling and simulation</figcaption>
+    </figure>
 
-    <div class="author-card">
-      <div class="author-card__avatar">SY</div>
-      <div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div>
-    </div>
+    <figure class="gallery-diagram">
+      <img src="images/modeling/gallery-2.png.display.webp" alt="Digital twin-driven human-robot collaboration framework" decoding="async" loading="lazy">
+      <figcaption>Fig. 7 — Digital twin-driven human–robot collaboration framework, showing the HDT and Robot Digital Twin working together.</figcaption>
+    </figure>
+
+    <figure class="gallery-diagram">
+      <img src="images/modeling/gallery-3.png.display.webp" alt="Roadmap for future Human Digital Twin development" decoding="async" loading="lazy">
+      <figcaption>Fig. 8 — Staged roadmap for future HDT development: from high-resolution digital shadows to real-time bidirectional twins.</figcaption>
+    </figure>
 
   </div>
 </section>
+
+
 
 <section class="project-section" id="publication">
   <h2>Read the Paper</h2>
@@ -207,6 +215,23 @@
   <span aria-hidden="true">↗</span>
 </a>
 
+
+  </div>
+</section>
+
+<section class="project-section" id="authors">
+  <h2>About the Authors</h2>
+  <div class="project-authors">
+
+    <div class="author-card">
+      <div class="author-card__avatar">EZ</div>
+      <div><p class="author-card__name">Enshen Zhu</p><a href="mailto:enshen@uoguelph.ca" class="author-card__email">enshen@uoguelph.ca</a></div>
+    </div>
+
+    <div class="author-card">
+      <div class="author-card__avatar">SY</div>
+      <div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div>
+    </div>
 
   </div>
 </section>
@@ -257,5 +282,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="js/resource-tracking.js"></script>
   </body>
 </html>
