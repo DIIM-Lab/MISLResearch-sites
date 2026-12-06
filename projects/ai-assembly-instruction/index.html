@@ -21,7 +21,8 @@
     <style>.project-hero__title { line-height: 1.18; text-wrap: balance; }</style>
 
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
-  </head>
+  <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+</head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
@@ -48,7 +49,7 @@
       </div>
     </nav>
 
-    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">AI for Assembly Instruction</h1>
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav><h1 class="project-hero__title">AI for Assembly Instruction</h1>
         <p class="project-hero__author">Developing a research direction that connects object recognition, assembly tracking, progress monitoring, and interactive instructions.</p>
       </div></section>
     <main id="main-content" class="project-content">
@@ -90,6 +91,7 @@
       </div>
     </main>
     <!-- FOOTER -->
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">

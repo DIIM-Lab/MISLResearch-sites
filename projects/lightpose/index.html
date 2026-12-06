@@ -23,7 +23,8 @@
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/project.css" />
 
-  </head>
+  <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+</head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
@@ -52,7 +53,7 @@
 
     <!-- PROJECT HERO -->
     <section class="project-hero">
-      <div class="project-hero__container">
+      <div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/digital-twin/">← Digital Twin hub</a></nav>
 
         <h1 class="project-hero__title">
           Detecting Worker Fatigue from a Camera — No Sensors Required
@@ -194,6 +195,7 @@
     </main>
 
     <!-- FOOTER -->
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/digital-twin/">← Digital Twin hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">

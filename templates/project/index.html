@@ -20,7 +20,8 @@
     <link rel="stylesheet" href="css/project.css" />
 
   <meta name="robots" content="noindex" />
-  </head>
+  <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+</head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
@@ -47,9 +48,10 @@
       </div>
     </nav>
 
-    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">Project Title</h1></div></section>
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://mislab.ca/">← MIS Lab home</a></nav><h1 class="project-hero__title">Project Title</h1></div></section>
     <main id="main-content" class="project-content"><div class="project-content__container"><div class="project-prose"><h2>Overview</h2><p>Replace this text with a project overview.</p><h2>Methods</h2><p>Describe the research methods.</p><h2>Publications and demonstrations</h2><p>Add verified links.</p></div></div></main>
     <!-- FOOTER -->
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://mislab.ca/">← MIS Lab home</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">

@@ -12,7 +12,7 @@ Each project can be moved independently; update inbound links and configure redi
 No deployment or redirects are configured by these files. `CNAME` names the intended domain only.
 The original repositories remain separate; updates do not sync automatically.
 
-To add a project, copy `templates/project/` to `projects/<project-name>/`, replace its placeholders, and remove its noindex tag. Add links from each relevant hub.
+To add a project, copy `templates/project/` to `projects/<project-name>/`, replace its placeholders, and remove its noindex tag. Add links from each relevant hub. In both Project navigation blocks, replace the default MIS Lab home link with the relevant Digital Twin and/or Robotics hub links; retain it for a standalone project.
 
 ## URL migration plan
 

@@ -20,7 +20,8 @@
     <link rel="stylesheet" href="css/project.css" />
 
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
-  </head>
+  <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+</head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
@@ -47,7 +48,7 @@
       </div>
     </nav>
 
-    <section class="project-hero"><div class="project-hero__container"><h1 class="project-hero__title">Retrieval-Augmented Robotic Manipulation</h1><p class="project-hero__author">Combining vision-language models, retrieved demonstrations, and visual feedback to support robotic manipulation.</p><p class="project-hero__author">Research by <strong>Zezhong Yu</strong>, <strong>Enshen Zhu</strong>, and <strong>Sheng Yang</strong>.</p></div></section>
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav><h1 class="project-hero__title">Retrieval-Augmented Robotic Manipulation</h1><p class="project-hero__author">Combining vision-language models, retrieved demonstrations, and visual feedback to support robotic manipulation.</p><p class="project-hero__author">Research by <strong>Zezhong Yu</strong>, <strong>Enshen Zhu</strong>, and <strong>Sheng Yang</strong>.</p></div></section>
 <main id="main-content" class="project-content"><div class="project-content__container"><figure class="project-content__image" style="background:#fff"><img src="images/research-framework.png" alt="Framework for extracting and retrieving task information, generating robotic actions, and correcting execution using camera feedback" /></figure>
 <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav><div class="project-prose">
 <h2 id="problem">The Problem</h2><p>Robotic manipulation must adapt to different instructions, objects, and environments. Approaches that depend on extensive task-specific demonstrations or repeated model training can be difficult to adapt when tasks change.</p>
@@ -56,6 +57,7 @@
 <section class="project-section" id="authors"><h2>About the Authors</h2><p>This research was conducted at the University of Guelph.</p><div class="project-authors"><div class="author-card"><div class="author-card__avatar">ZY</div><div><p class="author-card__name">Zezhong Yu</p></div></div><div class="author-card"><div class="author-card__avatar">EZ</div><div><p class="author-card__name">Enshen Zhu</p></div></div><div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Sheng Yang</p></div></div></div><p>Contact: <a href="mailto:syang19@uoguelph.ca">syang19@uoguelph.ca</a></p></section>
 <section class="project-section" id="publication"><h2>Research Paper</h2><p><strong>Retrieval-Augmented Generation for Vision-Language-Based Robotic Manipulation</strong><br />Zezhong Yu, Enshen Zhu, and Sheng Yang · Manuscript under review.</p></section></div></div></main>
     <!-- FOOTER -->
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">
