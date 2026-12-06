@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Detecting Worker Fatigue from a Camera — No Sensors Required | MIS Lab</title>
+    <title>LightPose: Fatigue-Aware Human Pose Estimation | MIS Lab</title>
     <meta
       name="description"
-      content="A lightweight AI system that tracks human body movement in real time to detect worker fatigue in manufacturing environments — without any wearable sensors."
+      content="A lightweight 3D pose estimation framework designed to support video-based analysis of fatigue-related movement."
     />
     <meta name="author" content="Da Long &amp; Dr. Sheng Yang" />
 
@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="css/project.css" />
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+<style>.repository-link { color:#08769c; font-weight:700; text-decoration:underline; text-underline-offset:3px; } .repository-link:hover { color:#064c68; } .repository-link:focus-visible { outline:3px solid #08769c; outline-offset:4px; }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
 <link rel="stylesheet" href="../../assets/css/project-structure.css" />
 </head>
@@ -58,42 +59,36 @@
       <div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../digital-twin/#human-projects">&#8592; Digital Twin hub</a></nav>
 
         <h1 class="project-hero__title">
-          Detecting Worker Fatigue from a Camera — No Sensors Required
+          LightPose: Fatigue-Aware Human Pose Estimation
         </h1>
 
+        <p class="project-hero__author">A lightweight 3D pose estimation framework for video-based analysis of fatigue-related movement.</p>
         <p class="project-hero__author">
-          By <strong>Da Long &amp; Dr. Sheng Yang</strong> · Published in <strong>Journal of Industrial Information Integration</strong>
-        </p>
+          Led by <strong>Da Long &amp; Dr. Sheng Yang</strong></p>
       </div>
     </section>
 
     <!-- PROJECT CONTENT -->
     <main id="main-content" class="project-content">
-      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read paper</a></nav>
+      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read paper</a><a href="https://github.com/DIIM-Lab/FatigueEstimation_Pose" target="_blank" rel="noopener noreferrer" data-resource-type="repository" data-resource-id="fatigue-estimation-pose-code" data-resource-location="quick_links">View code &#8599;</a></nav>
         <!-- FEATURED IMAGE -->
         <div class="project-content__image">
-          <img src="images/lightpose/hero.png.display.webp" alt="Overview of the LightPose fatigue-aware pose estimation framework" decoding="async">
+          <img src="images/lightpose/pose-fatigue-overview.png" alt="Video-based pose estimation and fatigue-related kinematic indicators" decoding="async">
         </div>
 
 
         <nav class="article-nav" aria-label="On this page">
           <span class="article-nav__label">On this page</span>
           <div class="article-nav__links">
-            <a href="#problem">Overview</a><a href="#outcomes">Key Outcomes</a><a href="#applications">Applications</a><a href="#gallery">Gallery</a><a href="#publication">Publication</a>
+            <a href="#problem">Overview</a><a href="#outcomes">Key Outcomes</a><a href="#applications">Applications</a><a href="#resources">Tools, Code and Data</a><a href="#gallery">Gallery</a><a href="#publication">Publication</a>
           </div>
         </nav>
 
 
         <div class="project-prose">
-          <h2 id="problem">Overview</h2>
+          <h2 id="problem">Overview</h2><p>Fatigue can affect movement and safety in manufacturing. Wearable sensors can provide useful physiological measurements, while video-based analysis offers another way to examine changes in movement without requiring a person to wear sensors during camera-based assessment.</p><p>Estimating 3D pose and fatigue-related movement from video requires both accurate representations of body motion and computationally efficient models. LightPose investigates this combination by incorporating kinematic fatigue indicators into pose estimation.</p><h2 id="solution">Research Approach</h2>
 
-<p>Fatigue is one of the biggest safety risks in manufacturing. Workers who are fatigued are nearly twice as likely to suffer injury or health-related job loss — yet most factories have no reliable way to monitor fatigue in real time. Traditional methods require workers to wear uncomfortable sensors (ECG patches, EMG electrodes, IMU devices) that are impractical on a busy production floor.</p>
-
-<p>Vision-based alternatives — using cameras to track movement — exist, but they typically require large, computationally heavy AI models that are too slow and too expensive to run on the kind of edge hardware found in real factories. There is a clear need for a lightweight, camera-only system that can detect fatigue accurately without disrupting work.</p>
-
-<h2 id="solution">Research Approach</h2>
-
-<p>We developed <strong>LightPose</strong>, a lightweight AI framework that estimates a worker’s full 3D body pose from a standard camera feed and uses that pose data to detect signs of fatigue — all in real time, with no wearable sensors.</p>
+<p>We developed <strong>LightPose</strong>, a lightweight AI framework for estimating 3D body pose from video and analyzing fatigue-related kinematic indicators. The camera-based approach is intended to support non-invasive movement assessment.</p>
 
 <p>The key innovation is a <strong>bone-segment cross-supervision mechanism</strong>: rather than analyzing each body joint independently, LightPose treats pairs of connected joints (like the shoulder and elbow) as a unit. Each joint is trained to predict where its partner joint should be, enforcing anatomically consistent body positions. This makes the model far more accurate without making it heavier. On top of this, LightPose is trained to recognize specific fatigue signals: reduced range of motion, disrupted joint coordination, and deteriorating movement smoothness — the same patterns a biomechanist would look for.</p>
 
@@ -133,24 +128,23 @@
   </li>
 </ul>
 
+<section class="project-section" id="resources"><h2>Tools, Code and Data</h2><p><strong>FatigueEstimation_Pose repository:</strong> Project code is hosted on GitHub. Access may require authorization.</p><p><a class="repository-link" href="https://github.com/DIIM-Lab/FatigueEstimation_Pose" target="_blank" rel="noopener noreferrer" data-resource-type="repository" data-resource-id="fatigue-estimation-pose-code" data-resource-location="resources">View Fatigue Estimation and Pose code on GitHub &#8599;</a></p></section>
 <section class="project-section" id="gallery">
   <h2>Gallery</h2>
   <div class="project-gallery">
+    
+    <figure class="gallery-diagram"><a href="images/lightpose/fatigue-sensor-context.png"><img loading="lazy" decoding="async" src="images/lightpose/fatigue-sensor-context.png" style="background:#fff" alt="Examples of wearable physiological sensing and fatigue data representation"></a><figcaption>Context for fatigue research: examples of physiological sensing and data representation. Select the image to enlarge.</figcaption></figure>
+    <figure class="gallery-diagram"><a href="images/lightpose/joint-fatigue-metrics.png"><img loading="lazy" decoding="async" src="images/lightpose/joint-fatigue-metrics.png" style="background:#fff" alt="Joint angle and coordination signals used to examine fatigue-related movement"></a><figcaption>Joint angles and coordination signals illustrate kinematic indicators of movement. Select the image to enlarge.</figcaption></figure>
+    <figure class="gallery-diagram"><a href="images/lightpose/lightpose-research-framework.png"><img loading="lazy" decoding="async" src="images/lightpose/lightpose-research-framework.png" style="background:#fff" alt="LightPose framework combining three-dimensional pose estimation and fatigue metrics"></a><figcaption>Research framework combining pose estimation, bone-segment guidance and fatigue-related metrics. Select the image to enlarge.</figcaption></figure>
+
+    <figure class="gallery-diagram"><a href="images/lightpose/cross-supervision-diagram.png"><img src="images/lightpose/cross-supervision-diagram.png" alt="Dual-stream cross-supervision, physics-informed regularization, and adaptive loss balancing for 3D joint positions" decoding="async" loading="lazy" style="background:#fff"></a><figcaption>The bone-segment cross-supervision mechanism combines joint streams, physical constraints and adaptive loss balancing for 3D pose estimation. Select the image to enlarge.</figcaption></figure>
 
     <figure class="gallery-diagram">
-      <img src="images/lightpose/gallery-1.png.display.webp" alt="Bone segment principle-guided dual-stream cross-supervision mechanism" decoding="async" loading="lazy">
-      <figcaption>Fig. 2 — The bone-segment cross-supervision mechanism. Each pair of connected joints (e.g. shoulder and elbow) are trained to predict each other&#39;s position, enforcing anatomical consistency without adding computational cost.</figcaption>
-    </figure>
-
-    <figure class="gallery-diagram">
-      <img src="images/lightpose/gallery-2.png" alt="Comparison of pose estimation accuracy vs computational cost across state-of-the-art models" decoding="async" loading="lazy">
+      <a href="images/lightpose/accuracy-cost-comparison.png"><img src="images/lightpose/accuracy-cost-comparison.png" alt="Comparison of pose estimation accuracy and computational cost across models" decoding="async" loading="lazy"></a>
       <figcaption>Fig. 4 — LightPose versus state-of-the-art models on Human3.6M: accuracy (MPJPE) vs. computational cost (MACs/frame). LightPose sits closest to the efficiency frontier.</figcaption>
     </figure>
 
-    <figure class="gallery-diagram">
-      <img src="images/lightpose/gallery-3.png.display.webp" alt="Visual summary of fatigue metrics used in LightPose" decoding="async" loading="lazy">
-      <figcaption>Fig. 8 — The four fatigue metrics used to evaluate LightPose: K-Score (overall fatigue index), Range of Motion (joint flexibility), Continuous Relative Phase (inter-joint coordination), and CRP-STD (coordination stability).</figcaption>
-    </figure>
+    
 
   </div>
 </section>
@@ -237,5 +231,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="../../assets/js/resource-tracking.js"></script>
   </body>
 </html>

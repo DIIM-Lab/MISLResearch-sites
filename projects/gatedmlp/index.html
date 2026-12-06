@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Lightweight AI for Human Motion Prediction | MIS Lab</title>
+    <title>Gated MLP: Human Motion Prediction | MIS Lab</title>
     <meta
       name="description"
       content="A lightweight AI system that predicts human movement with 9% better accuracy while using 9x less computing power than existing methods."
@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="css/project.css" />
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+<style>.repository-link { color:#08769c; font-weight:700; text-decoration:underline; text-underline-offset:3px; } .repository-link:hover { color:#064c68; } .repository-link:focus-visible { outline:3px solid #08769c; outline-offset:4px; }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
 <link rel="stylesheet" href="../../assets/css/project-structure.css" />
 </head>
@@ -58,18 +59,18 @@
       <div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../digital-twin/#human-projects">&#8592; Digital Twin hub</a></nav>
 
         <h1 class="project-hero__title">
-          Lightweight AI for Human Motion Prediction
+          Gated MLP: Human Motion Prediction
         </h1>
 
+        <p class="project-hero__author">Combining gaze and body pose in a lightweight model to predict human motion.</p>
         <p class="project-hero__author">
-          By <strong>Umair Asim, Enshen Zhu &amp; Dr. Sheng Yang</strong> · Accepted in <strong>NPJ Advanced Manufacturing</strong>
-        </p>
+          Led by <strong>Umair Asim, Enshen Zhu &amp; Dr. Sheng Yang</strong></p>
       </div>
     </section>
 
     <!-- PROJECT CONTENT -->
     <main id="main-content" class="project-content">
-      <div class="project-content__container">
+      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read paper</a><a href="https://github.com/DIIM-Lab/Gated_MLP" target="_blank" rel="noopener noreferrer" data-resource-type="repository" data-resource-id="gated-mlp-code" data-resource-location="quick_links">View code &#8599;</a></nav>
         <!-- FEATURED IMAGE -->
         <div class="project-content__image">
           <img src="images/gatedmlp/hero.png.display.webp" alt="Gated MLP architecture for human motion prediction" decoding="async">
@@ -79,7 +80,7 @@
         <nav class="article-nav" aria-label="On this page">
           <span class="article-nav__label">On this page</span>
           <div class="article-nav__links">
-            <a href="#problem">Overview</a><a href="#outcomes">Key Outcomes</a><a href="#applications">Applications</a><a href="#gallery">Gallery</a>
+            <a href="#problem">Overview</a><a href="#outcomes">Key Outcomes</a><a href="#applications">Applications</a><a href="#resources">Tools, Code and Data</a><a href="#gallery">Gallery</a><a href="#publication">Publication</a>
           </div>
         </nav>
 
@@ -133,18 +134,16 @@
   </li>
 </ul>
 
+<section class="project-section" id="resources"><h2>Tools, Code and Data</h2><p><strong>Gated MLP repository:</strong> Project code is hosted on GitHub. Access may require authorization.</p><p><a class="repository-link" href="https://github.com/DIIM-Lab/Gated_MLP" target="_blank" rel="noopener noreferrer" data-resource-type="repository" data-resource-id="gated-mlp-code" data-resource-location="resources">View Gated MLP code on GitHub &#8599;</a></p></section>
 <section class="project-section" id="gallery">
   <h2>Gallery</h2>
   <div class="project-gallery">
 
-    <figure class="gallery-diagram">
-      <img src="images/gatedmlp/gallery-1.png.display.webp" alt="Gated MLP architecture diagram" decoding="async" loading="lazy">
-      <figcaption></figcaption>
-    </figure>
+    <figure class="gallery-diagram"><a href="images/gatedmlp/gated-mlp-architecture.png"><img src="images/gatedmlp/gated-mlp-architecture.png" alt="Gated MLP architecture combining pose and gaze features through cross-attention and a learnable gate" decoding="async" loading="lazy"></a><figcaption>Gated MLP architecture combining pose and gaze features for motion prediction. Select the image to enlarge.</figcaption></figure>
 
-  </div>
-</section>
+  <figure class="gallery-diagram"><a href="images/gatedmlp/performance-comparison.png"><img src="images/gatedmlp/performance-comparison.png" alt="Gated MLP and GazeMotion prediction error across time horizons from 200 to 1000 milliseconds" decoding="async" loading="lazy"></a><figcaption>Comparison of Gated MLP and GazeMotion prediction error across prediction horizons. Select the image to enlarge.</figcaption></figure></div></section>
 
+<section class="project-section" id="publication"><h2>Publication</h2><div class="project-publications"><div class="project-publication"><div class="project-publication__icon" aria-hidden="true">&#9636;</div><div class="project-publication__content"><h4>Efficient Multimodal Human Motion Prediction: A Gated MLP Approach for Gaze–Pose Integration</h4><p>Umair Asim, Enshen Zhu and Sheng Yang &middot; npj Advanced Manufacturing &middot; Accepted</p></div></div></div></section>
 <section class="project-section">
   <h2>About the Authors</h2>
   <div class="project-authors">
@@ -213,5 +212,6 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="../../assets/js/resource-tracking.js"></script>
   </body>
 </html>
