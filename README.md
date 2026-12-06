@@ -3,7 +3,7 @@
 A static research umbrella containing robotics and digital twin hubs plus independent project pages.
 
 - `index.html`: research landing page
-- `robotics/` and `digital-twin/`: research hubs
+- `robotics/`, `digital-twin/`, and `additive-manufacturing/`: research hubs
 - `projects/<project>/`: self-contained project page with its own CSS, JS and images
 - `assets/`: assets shared by the hub pages
 
