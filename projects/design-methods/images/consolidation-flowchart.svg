@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1420" role="img" aria-labelledby="title desc">
+  <title id="title">Part consolidation design workflow</title>
+  <desc id="desc">Assembly design and requirements inform functional analysis, functional surfaces, build orientation, support checks, functional volumes and an initial design space. Decision loops revise the surfaces or design space when necessary.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#395875"/></marker>
+    <style>
+      .box { fill:#f1f7fb; stroke:#557d9d; stroke-width:2.5; }
+      .input { fill:#fff8e6; stroke:#b58a35; stroke-width:2.5; }
+      .output { fill:#eaf7f3; stroke:#529786; stroke-width:2.5; }
+      .decision { fill:#fff4dc; stroke:#c58d30; stroke-width:2.5; }
+      .terminal { fill:#e8f3f9; stroke:#387fa3; stroke-width:2.5; }
+      .line { fill:none; stroke:#395875; stroke-width:3; marker-end:url(#arrow); }
+      .label { font:600 20px 'Segoe UI',Arial,sans-serif; fill:#102b42; text-anchor:middle; }
+      .small { font:600 17px 'Segoe UI',Arial,sans-serif; fill:#285069; }
+    </style>
+  </defs>
+  <rect class="terminal" x="425" y="20" width="150" height="55" rx="27"/><text class="label" x="500" y="55">Start</text>
+  <rect class="input" x="25" y="105" width="220" height="65" rx="9"/><text class="label" x="135" y="133"><tspan x="135">Assembly design</tspan><tspan x="135" dy="23">(CAD)</tspan></text>
+  <rect class="input" x="25" y="190" width="220" height="65" rx="9"/><text class="label" x="135" y="218"><tspan x="135">Design</tspan><tspan x="135" dy="23">requirements</tspan></text>
+  <rect class="box" x="350" y="130" width="300" height="70" rx="10"/><text class="label" x="500" y="173">Functional analysis</text>
+  <rect class="output" x="830" y="130" width="230" height="70" rx="10"/><text class="label" x="945" y="158"><tspan x="945">Functional</tspan><tspan x="945" dy="23">entities</tspan></text>
+  <rect class="box" x="350" y="260" width="300" height="78" rx="10"/><text class="label" x="500" y="290"><tspan x="500">Specify functional</tspan><tspan x="500" dy="24">surfaces (FS)</tspan></text>
+  <rect class="output" x="830" y="264" width="230" height="70" rx="10"/><text class="label" x="945" y="307">New FS</text>
+  <rect class="box" x="350" y="395" width="300" height="78" rx="10"/><text class="label" x="500" y="425"><tspan x="500">Determine build</tspan><tspan x="500" dy="24">orientation (BO)</tspan></text>
+  <rect class="output" x="830" y="399" width="230" height="70" rx="10"/><text class="label" x="945" y="442">BO</text>
+  <path class="decision" d="M500 515 L650 575 L500 635 L350 575 Z"/><text class="label" x="500" y="568"><tspan x="500">Does the FS</tspan><tspan x="500" dy="24">need support?</tspan></text>
+  <path class="decision" d="M500 680 L650 740 L500 800 L350 740 Z"/><text class="label" x="500" y="733"><tspan x="500">Is the support</tspan><tspan x="500" dy="24">removable?</tspan></text>
+  <rect class="box" x="350" y="865" width="300" height="76" rx="10"/><text class="label" x="500" y="894"><tspan x="500">Thicken FS into</tspan><tspan x="500" dy="24">discrete volumes</tspan></text>
+  <rect class="output" x="830" y="868" width="230" height="70" rx="10"/><text class="label" x="945" y="911">FVs</text>
+  <rect class="box" x="350" y="1000" width="300" height="76" rx="10"/><text class="label" x="500" y="1029"><tspan x="500">Generate initial</tspan><tspan x="500" dy="24">design space (IDS)</tspan></text>
+  <rect class="output" x="830" y="1003" width="230" height="70" rx="10"/><text class="label" x="945" y="1046">IDS</text>
+  <path class="decision" d="M500 1120 L650 1180 L500 1240 L350 1180 Z"/><text class="label" x="500" y="1173"><tspan x="500">Does the IDS meet</tspan><tspan x="500" dy="24">loading conditions?</tspan></text>
+  <rect class="terminal" x="425" y="1320" width="150" height="55" rx="27"/><text class="label" x="500" y="1355">End</text>
+  <path class="line" d="M500 75 V130"/><path class="line" d="M245 137 H300 V165 H350"/><path class="line" d="M245 222 H300 V165 H350"/><path class="line" d="M650 165 H830"/>
+  <path class="line" d="M500 200 V260"/><path class="line" d="M650 299 H830"/><path class="line" d="M500 338 V395"/><path class="line" d="M650 434 H830"/><path class="line" d="M500 473 V515"/>
+  <path class="line" d="M500 635 V680"/><text class="small" x="515" y="661">Yes</text>
+  <path class="line" d="M650 575 H745 V903 H650"/><text class="small" x="674" y="565">No</text>
+  <path class="line" d="M500 800 V865"/><text class="small" x="515" y="837">Yes</text>
+  <path class="line" d="M350 740 H270 V299 H350"/><text class="small" x="291" y="729">No</text>
+  <path class="line" d="M650 903 H830"/><path class="line" d="M500 941 V1000"/><path class="line" d="M650 1038 H830"/><path class="line" d="M500 1076 V1120"/>
+  <path class="line" d="M350 1180 H270 V1038 H350"/><text class="small" x="291" y="1169">No</text>
+  <path class="line" d="M500 1240 V1320"/><text class="small" x="515" y="1285">Yes</text>
+</svg>
