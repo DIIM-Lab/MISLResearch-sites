@@ -14,6 +14,12 @@
  .hub-card { position: relative; isolation: isolate; overflow: hidden; padding: 180px 30px 28px; min-height: 350px; }
 .dt-card-background { position: absolute; top: 0; left: 0; width: 100%; height: 260px; object-fit: cover; z-index: -2; }
 .hub-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 125px, rgba(255,255,255,.18) 145px, rgba(255,255,255,.93) 180px, #fff 215px); z-index: -1; } .dt-card-background[src*="human-twin-concept"] { object-position: 50% 38%; } .dt-card-background[src*="process-twin-concept"] { object-position: 50% 48%; } .dt-card-background[src*="product-twin-concept"] { object-position: 50% 48%; } .dt-card-background[src*="cloud-twin.png"] { object-position: 50% 70%; } .dt-card-background[src*="vehicle-and-camper"] { object-fit: contain; object-position: center top; background: #fff; } .dt-card-background[src*="/human-twin-modeling/"], .dt-card-background[src*="/lightpose/"], .dt-card-background[src*="/precnet/"], .dt-card-background[src*="/gatedmlp/"], .dt-card-background[src*="/trust-aware-collaboration/"], .dt-card-background[src*="recommendations.png"], .dt-card-background[src*="mask-model.png"] { object-fit: contain; object-position: center top; background: #fff; }
+/* Match the Digital Twin hub: keep desktop card text below the image fade. */
+@media (min-width: 769px) {
+  .hub-card { padding-top: 230px; min-height: 400px; }
+  .dt-card-background { height: 230px; }
+  .hub-card::before { background: linear-gradient(to bottom, transparent 145px, rgba(255,255,255,.3) 175px, rgba(255,255,255,.94) 210px, #fff 228px); }
+}
 .hub-card h3 { position: relative; }
 @media (max-width: 768px) { .hub-card { padding: 170px 24px 24px; min-height: 330px; } .dt-card-background { height: 250px; } }
 .hub-hero__visual { border-radius: 0; box-shadow: none; } .hub-hero__visual::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to right, #0b1729 0%, transparent 19%, transparent 85%, #0b1729 100%), linear-gradient(to bottom, #0b1729 0%, transparent 15%, transparent 85%, #0b1729 100%); }
