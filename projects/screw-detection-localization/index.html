@@ -21,13 +21,14 @@
 
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+<link rel="stylesheet" href="../../assets/css/mobile.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
       <div class="nav__container">
         <a href="https://mislab.ca/" class="nav__logo">
-          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" decoding="async">
           <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
         </a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
@@ -48,14 +49,14 @@
       </div>
     </nav>
 
-    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav><h1 class="project-hero__title">Screw Detection and Localization</h1>
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../robotics/#assembly-disassembly-projects">&#8592; Robotics hub</a></nav><h1 class="project-hero__title">Screw Detection and Localization</h1>
         <p class="project-hero__author">Computer vision for detecting fasteners and refining their positions for robotic disassembly of electric vehicle batteries.</p>
         <p class="project-hero__author">Research by <strong>Alireza Naseri</strong>, <strong>Syad Khwajazada</strong>, and <strong>Dr. Sheng Yang</strong> across two studies in <strong>The International Journal of Advanced Manufacturing Technology</strong>.</p>
       </div></section>
     <main id="main-content" class="project-content">
       <div class="project-content__container">
         <figure class="project-content__image">
-          <img src="images/screw-detection-study.png" alt="Faster R-CNN and YOLO detecting screws on an electric vehicle battery" />
+          <img src="images/screw-detection-study.png.display.webp" alt="Faster R-CNN and YOLO detecting screws on an electric vehicle battery" decoding="async">
 
         </figure>
         <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#authors">Authors</a><a href="#publication">Publications</a></div></nav>
@@ -72,10 +73,10 @@
           </ul>
           <section class="project-section" id="gallery">
             <h2>Gallery</h2><div class="project-gallery">
-              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/detector-comparison-laptop.png" alt="YOLO and Faster R-CNN detection results on a laptop screw image" /></figure>
-              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/localization-pipeline.jpg" alt="Three-stage screw localization pipeline using object detection, segmentation and residual refinement" /><figcaption>Localization study, Fig. 1: the coarse-to-fine screw center localization pipeline.</figcaption></figure>
-              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-network.jpg" alt="Residual refinement network and its correction of a segmented screw center" /><figcaption>Localization study, Fig. 2: residual refinement network and center correction.</figcaption></figure>
-              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-example.jpg" alt="Screw center estimates before and after refinement compared with the ground truth" /><figcaption>Localization study, Fig. 4: the SAM centroid, refined center and ground-truth center on a test sample.</figcaption></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/detector-comparison-laptop.png.display.webp" alt="YOLO and Faster R-CNN detection results on a laptop screw image" decoding="async"></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/localization-pipeline.jpg.display.webp" alt="Three-stage screw localization pipeline using object detection, segmentation and residual refinement" decoding="async"><figcaption>Localization study, Fig. 1: the coarse-to-fine screw center localization pipeline.</figcaption></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-network.jpg.display.webp" alt="Residual refinement network and its correction of a segmented screw center" decoding="async"><figcaption>Localization study, Fig. 2: residual refinement network and center correction.</figcaption></figure>
+              <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-example.jpg.display.webp" alt="Screw center estimates before and after refinement compared with the ground truth" decoding="async"><figcaption>Localization study, Fig. 4: the SAM centroid, refined center and ground-truth center on a test sample.</figcaption></figure>
             </div>
           </section>
           <section class="project-section" id="demonstration"><h2>Demonstration</h2><p>See the screw detection and localization research in action:</p><p><a href="https://youtu.be/bYtTCJcJUSs" target="_blank" rel="noopener noreferrer">Watch the demonstration</a></p></section>
@@ -96,11 +97,11 @@
       </div>
     </main>
     <!-- FOOTER -->
-<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav>
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="../../robotics/#assembly-disassembly-projects">&#8592; Robotics hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">
-          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" decoding="async">
         </div>
         <div class="footer__links">
           <a

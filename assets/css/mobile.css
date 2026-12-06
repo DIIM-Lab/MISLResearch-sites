@@ -1,0 +1,21 @@
+﻿/* Shared small-screen safeguards for research hubs and project pages. */
+@media (max-width: 600px) {
+  .nav__container, .project-hero__container, .project-content__container,
+  .hub-wrap, .hub-card, .project-prose, .project-publication__content { min-width: 0; }
+  .project-hero__title, .project-prose h2, .project-prose h3,
+  .hub-card h3, .project-publication h4 { overflow-wrap: break-word; }
+  .project-hub-links { gap: .65rem 1rem; }
+  .project-hub-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .project-content__image, .gallery-diagram { max-width: 100%; }
+  .project-content__image img, .gallery-diagram img { max-width: 100%; height: auto; }
+  .project-prose table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .project-publication { min-width: 0; }
+  .footer__lab-name { white-space: normal; }
+}
+@media (max-width: 380px) {
+  .am-theme summary, .project-accordion summary { gap: 8px; font-size: 1.05rem; }
+  .am-theme__meta, .project-accordion__meta { gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

@@ -22,13 +22,14 @@
 
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+<link rel="stylesheet" href="../../assets/css/mobile.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
       <div class="nav__container">
         <a href="https://mislab.ca/" class="nav__logo">
-          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" decoding="async">
           <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
         </a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
@@ -49,13 +50,13 @@
       </div>
     </nav>
 
-    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav><h1 class="project-hero__title">AI for Assembly Instruction</h1>
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../robotics/#assembly-disassembly-projects">&#8592; Robotics hub</a></nav><h1 class="project-hero__title">AI for Assembly Instruction</h1>
         <p class="project-hero__author">Developing a research direction that connects object recognition, assembly tracking, progress monitoring, and interactive instructions.</p>
       </div></section>
     <main id="main-content" class="project-content">
       <div class="project-content__container">
         <figure class="project-content__image">
-          <img src="images/ai-assembly-instruction/dataset-examples.png" alt="Examples of keyboards and a hand from the related assembly perception dataset" />
+          <img src="images/ai-assembly-instruction/dataset-examples.png.display.webp" alt="Examples of keyboards and a hand from the related assembly perception dataset" decoding="async">
         </figure>
         <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#overview">Overview</a><a href="#related">Related research</a><a href="#outcomes">Outcomes</a><a href="#direction">Research direction</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav>
         <div class="project-prose">
@@ -76,9 +77,9 @@
           </ul>
           <p>Assembly tracking and progress monitoring are planned directions for future publications; they are not evaluated in the current detection study.</p>
           <section class="project-section" id="gallery"><h2>Related Research Gallery</h2><p>Figures from the ensemble-learning study illustrate its dataset, model configurations, and example detections.</p><div class="project-gallery">
-            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/dataset-examples.png" alt="Keyboard and hand images from the assembly perception dataset" /><figcaption>Fig. 1 — Examples of training dataset images.</figcaption></figure>
-            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/detector-configurations.jpg" alt="Flow charts comparing all-in-one, grouped, and ensemble detector configurations" /><figcaption>Fig. 2 — All-in-one, grouped, and ensemble model configurations.</figcaption></figure>
-            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/ensemble-detection.png" alt="Example keyboard image with object detection bounding boxes" /><figcaption>Fig. 3 — Example ensemble detection results on a keyboard.</figcaption></figure>
+            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/dataset-examples.png.display.webp" alt="Keyboard and hand images from the assembly perception dataset" decoding="async"><figcaption>Fig. 1 — Examples of training dataset images.</figcaption></figure>
+            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/detector-configurations.jpg" alt="Flow charts comparing all-in-one, grouped, and ensemble detector configurations" decoding="async"><figcaption>Fig. 2 — All-in-one, grouped, and ensemble model configurations.</figcaption></figure>
+            <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/ensemble-detection.png" alt="Example keyboard image with object detection bounding boxes" decoding="async"><figcaption>Fig. 3 — Example ensemble detection results on a keyboard.</figcaption></figure>
           </div></section>
           <section class="project-section" id="demonstration"><h2>Assembly Instruction Demonstration</h2><p>Explore the interactive assembly instruction demonstration:</p><p><a href="https://youtu.be/E_SfK_zN75Q" target="_blank" rel="noopener noreferrer">Watch LLM for Interactive Assembly Instructions</a></p></section>
           <section class="project-section" id="authors"><h2>Related Paper Authors</h2><p>The related detection study was authored at the Department of Mechanical Engineering, University of Guelph.</p><div class="project-authors">
@@ -91,11 +92,11 @@
       </div>
     </main>
     <!-- FOOTER -->
-<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav>
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="../../robotics/#assembly-disassembly-projects">&#8592; Robotics hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">
-          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" decoding="async">
         </div>
         <div class="footer__links">
           <a

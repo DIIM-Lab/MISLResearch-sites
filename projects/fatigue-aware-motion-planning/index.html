@@ -21,13 +21,14 @@
 
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+<link rel="stylesheet" href="../../assets/css/mobile.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
       <div class="nav__container">
         <a href="https://mislab.ca/" class="nav__logo">
-          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" decoding="async">
           <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
         </a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
@@ -48,8 +49,8 @@
       </div>
     </nav>
 
-    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav><h1 class="project-hero__title">Fatigue-Aware Motion Planning for Human–Robot Assembly</h1><p class="project-hero__author">Using human fatigue information to adapt mobile robot paths during collaborative assembly.</p><p class="project-hero__author">Research by Junfei Li, Jasmun Banwait, Da Long, Simon X. Yang, and Sheng Yang.</p></div></section>
-<main id="main-content" class="project-content"><div class="project-content__container"><figure class="project-content__image"><img src="images/fatigue-paths.png" alt="Robot paths around a human work region and an obstacle under different conditions" /></figure>
+    <section class="project-hero"><div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../robotics/#human-robot-projects">&#8592; Robotics hub</a></nav><h1 class="project-hero__title">Fatigue-Aware Motion Planning for Human–Robot Assembly</h1><p class="project-hero__author">Using human fatigue information to adapt mobile robot paths during collaborative assembly.</p><p class="project-hero__author">Research by Junfei Li, Jasmun Banwait, Da Long, Simon X. Yang, and Sheng Yang.</p></div></section>
+<main id="main-content" class="project-content"><div class="project-content__container"><figure class="project-content__image"><img src="images/fatigue-paths.png" alt="Robot paths around a human work region and an obstacle under different conditions" decoding="async"></figure>
 <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav><div class="project-prose">
 <h2 id="problem">The Problem</h2><p>In collaborative assembly, mobile robots and people may share constrained spaces. A fixed clearance around a human work area cannot reflect changes in a worker’s state or the available space. This research investigates how fatigue-related information can inform a robot’s choice of route.</p>
 <h2 id="methods">Our Approach</h2><p>The framework constructs a vision-derived fatigue-related index from observed eye and mouth behaviors. It incorporates that index into a bio-inspired neural network, shaping an inhibitory field around the human work region. A nonholonomic connection strategy accounts for the mobile robot’s movement constraints when generating a path.</p>
@@ -57,11 +58,11 @@
 <section class="project-section" id="authors"><h2>About the Authors</h2><p>The study was conducted by researchers affiliated with Lakehead University and the University of Guelph.</p><div class="project-authors"><div class="author-card"><div class="author-card__avatar">JL</div><div><p class="author-card__name">Junfei Li</p></div></div><div class="author-card"><div class="author-card__avatar">JB</div><div><p class="author-card__name">Jasmun Banwait</p></div></div><div class="author-card"><div class="author-card__avatar">DL</div><div><p class="author-card__name">Da Long</p></div></div><div class="author-card"><div class="author-card__avatar">XY</div><div><p class="author-card__name">Simon X. Yang</p></div></div><div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Sheng Yang</p></div></div></div><p>Contact: <a href="mailto:syang19@uoguelph.ca">syang19@uoguelph.ca</a></p></section>
 <section class="project-section" id="publication"><h2>Read the Paper</h2><div class="project-publications"><a href="https://doi.org/10.3390/machines14101165" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true">▤</div><div class="project-publication__content"><h4>A Novel Neurodynamics-Based Approach to Fatigue-Aware Motion Planning in Human–Robot Collaborative Assembly</h4><p>Junfei Li, Jasmun Banwait, Da Long, Simon X. Yang, and Sheng Yang · Machines, 2026</p></div><span aria-hidden="true">↗</span></a></div></section></div></div></main>
     <!-- FOOTER -->
-<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/robotics/">← Robotics hub</a></nav>
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="../../robotics/#human-robot-projects">&#8592; Robotics hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">
-          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" decoding="async">
         </div>
         <div class="footer__links">
           <a

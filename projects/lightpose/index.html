@@ -24,13 +24,14 @@
     <link rel="stylesheet" href="css/project.css" />
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
+<link rel="stylesheet" href="../../assets/css/mobile.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
     <nav class="nav">
       <div class="nav__container">
         <a href="https://mislab.ca/" class="nav__logo">
-          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" />
+          <img src="images/MISL_Logo_outlined.svg" alt="MISL" class="nav__logo-img" decoding="async">
           <span class="lab-name">Manufacturing and Intelligent Systems Lab</span>
         </a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
@@ -53,7 +54,7 @@
 
     <!-- PROJECT HERO -->
     <section class="project-hero">
-      <div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="https://research.mislab.ca/digital-twin/">← Digital Twin hub</a></nav>
+      <div class="project-hero__container"><nav class="project-hub-links" aria-label="Project navigation"><a href="../../digital-twin/#human-projects">&#8592; Digital Twin hub</a></nav>
 
         <h1 class="project-hero__title">
           Detecting Worker Fatigue from a Camera — No Sensors Required
@@ -70,7 +71,7 @@
       <div class="project-content__container">
         <!-- FEATURED IMAGE -->
         <div class="project-content__image">
-          <img src="images/lightpose/hero.png" alt="Overview of the LightPose fatigue-aware pose estimation framework" />
+          <img src="images/lightpose/hero.png.display.webp" alt="Overview of the LightPose fatigue-aware pose estimation framework" decoding="async">
         </div>
 
 
@@ -136,17 +137,17 @@
   <div class="project-gallery">
 
     <figure class="gallery-diagram">
-      <img src="images/lightpose/gallery-1.png" alt="Bone segment principle-guided dual-stream cross-supervision mechanism" />
+      <img src="images/lightpose/gallery-1.png.display.webp" alt="Bone segment principle-guided dual-stream cross-supervision mechanism" decoding="async" loading="lazy">
       <figcaption>Fig. 2 — The bone-segment cross-supervision mechanism. Each pair of connected joints (e.g. shoulder and elbow) are trained to predict each other&#39;s position, enforcing anatomical consistency without adding computational cost.</figcaption>
     </figure>
 
     <figure class="gallery-diagram">
-      <img src="images/lightpose/gallery-2.png" alt="Comparison of pose estimation accuracy vs computational cost across state-of-the-art models" />
+      <img src="images/lightpose/gallery-2.png" alt="Comparison of pose estimation accuracy vs computational cost across state-of-the-art models" decoding="async" loading="lazy">
       <figcaption>Fig. 4 — LightPose versus state-of-the-art models on Human3.6M: accuracy (MPJPE) vs. computational cost (MACs/frame). LightPose sits closest to the efficiency frontier.</figcaption>
     </figure>
 
     <figure class="gallery-diagram">
-      <img src="images/lightpose/gallery-3.png" alt="Visual summary of fatigue metrics used in LightPose" />
+      <img src="images/lightpose/gallery-3.png.display.webp" alt="Visual summary of fatigue metrics used in LightPose" decoding="async" loading="lazy">
       <figcaption>Fig. 8 — The four fatigue metrics used to evaluate LightPose: K-Score (overall fatigue index), Range of Motion (joint flexibility), Continuous Relative Phase (inter-joint coordination), and CRP-STD (coordination stability).</figcaption>
     </figure>
 
@@ -195,11 +196,11 @@
     </main>
 
     <!-- FOOTER -->
-<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="https://research.mislab.ca/digital-twin/">← Digital Twin hub</a></nav>
+<nav class="project-hub-links project-hub-links--bottom" aria-label="Project navigation"><a href="../../digital-twin/#human-projects">&#8592; Digital Twin hub</a></nav>
     <footer class="footer">
       <div class="footer__content">
         <div class="footer__logo">
-          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" />
+          <img src="images/guelph_horizontal.svg" alt="University of Guelph" class="footer__logo-img" decoding="async">
         </div>
         <div class="footer__links">
           <a
