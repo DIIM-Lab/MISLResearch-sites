@@ -23,6 +23,9 @@
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
+<link rel="stylesheet" href="../../assets/css/project-structure.css" />
+<meta name="analytics-measurement-id" content="" />
+<meta name="analytics-project-id" content="ai-assembly-instruction" />
 </head>
   <body>
     <!-- NAVIGATION -->
@@ -54,13 +57,13 @@
         <p class="project-hero__author">Developing a research direction that connects object recognition, assembly tracking, progress monitoring, and interactive instructions.</p>
       </div></section>
     <main id="main-content" class="project-content">
-      <div class="project-content__container">
+      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read paper</a><a href="#demonstration">Watch demonstration</a></nav>
         <figure class="project-content__image">
           <img src="images/ai-assembly-instruction/dataset-examples.png.display.webp" alt="Examples of keyboards and a hand from the related assembly perception dataset" decoding="async">
         </figure>
-        <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#overview">Overview</a><a href="#related">Related research</a><a href="#outcomes">Outcomes</a><a href="#direction">Research direction</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#authors">Authors</a><a href="#publication">Publication</a></div></nav>
+        <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#overview">Overview</a><a href="#related">Related research</a><a href="#outcomes">Outcomes</a><a href="#direction">Research direction</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#publication">Publication</a><a href="#authors">Authors</a></div></nav>
         <div class="project-prose">
-          <h2 id="overview">The Project</h2>
+          <h2 id="overview">Overview</h2>
           <p>Assembly involves identifying components, understanding how they are put together, and knowing which steps have been completed. This project explores how AI-supported instructions and visual perception can help make that information available during assembly.</p>
           <p>The current research establishes a perception foundation by recognizing components and human features. Future work will investigate how recognized objects are assembled, how assembly activities can be tracked, and how progress can be monitored to support interactive instructions.</p>
           <h2 id="related">Related Research: Assembly Perception</h2>
@@ -81,13 +84,13 @@
             <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/detector-configurations.jpg" alt="Flow charts comparing all-in-one, grouped, and ensemble detector configurations" decoding="async"><figcaption>Fig. 2 — All-in-one, grouped, and ensemble model configurations.</figcaption></figure>
             <figure class="gallery-diagram"><img loading="lazy" src="images/ai-assembly-instruction/ensemble-detection.png" alt="Example keyboard image with object detection bounding boxes" decoding="async"><figcaption>Fig. 3 — Example ensemble detection results on a keyboard.</figcaption></figure>
           </div></section>
-          <section class="project-section" id="demonstration"><h2>Assembly Instruction Demonstration</h2><p>Explore the interactive assembly instruction demonstration:</p><p><a href="https://youtu.be/E_SfK_zN75Q" target="_blank" rel="noopener noreferrer">Watch LLM for Interactive Assembly Instructions</a></p></section>
-          <section class="project-section" id="authors"><h2>Related Paper Authors</h2><p>The related detection study was authored at the Department of Mechanical Engineering, University of Guelph.</p><div class="project-authors">
+          <section class="project-section" id="demonstration"><h2>Assembly Instruction Demonstration</h2><p>Explore the interactive assembly instruction demonstration:</p><p><a href="https://youtu.be/E_SfK_zN75Q" data-resource-type="demo" data-resource-id="interactive-assembly-demo" data-resource-location="demonstration" target="_blank" rel="noopener noreferrer">Watch LLM for Interactive Assembly Instructions</a></p></section>
+          <section class="project-section" id="publication"><h2>Related Publication</h2><p>The following conference paper describes the assembly perception research:</p><div class="project-publications"><div class="project-publication"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Ensemble learning-based multi-object detection in assembly production</h4><p>Syad Khwajazada, Alireza Naseri and Sheng Yang · CSME-CFDSC-CSR 2026</p></div></div></div></section>
+<section class="project-section" id="authors"><h2>Related Paper Authors</h2><p>The related detection study was authored at the Department of Mechanical Engineering, University of Guelph.</p><div class="project-authors">
             <div class="author-card"><div class="author-card__avatar">SK</div><div><p class="author-card__name">Syad Khwajazada</p></div></div>
             <div class="author-card"><div class="author-card__avatar">AN</div><div><p class="author-card__name">Alireza Naseri</p></div></div>
             <div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div></div>
           </div></section>
-          <section class="project-section" id="publication"><h2>Related Publication</h2><p>The following conference paper describes the assembly perception research:</p><div class="project-publications"><div class="project-publication"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Ensemble learning-based multi-object detection in assembly production</h4><p>Syad Khwajazada, Alireza Naseri and Sheng Yang · CSME-CFDSC-CSR 2026</p></div></div></div></section>
         </div>
       </div>
     </main>
@@ -132,5 +135,6 @@
     </footer>
 
     <script src="js/main.js"></script>
-  </body>
+  <script src="../../assets/js/resource-tracking.js"></script>
+</body>
 </html>

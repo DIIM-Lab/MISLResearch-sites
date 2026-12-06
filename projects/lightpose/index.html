@@ -25,6 +25,7 @@
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
+<link rel="stylesheet" href="../../assets/css/project-structure.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
@@ -68,7 +69,7 @@
 
     <!-- PROJECT CONTENT -->
     <main id="main-content" class="project-content">
-      <div class="project-content__container">
+      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read paper</a></nav>
         <!-- FEATURED IMAGE -->
         <div class="project-content__image">
           <img src="images/lightpose/hero.png.display.webp" alt="Overview of the LightPose fatigue-aware pose estimation framework" decoding="async">
@@ -84,13 +85,13 @@
 
 
         <div class="project-prose">
-          <h2 id="problem">The Problem</h2>
+          <h2 id="problem">Overview</h2>
 
 <p>Fatigue is one of the biggest safety risks in manufacturing. Workers who are fatigued are nearly twice as likely to suffer injury or health-related job loss — yet most factories have no reliable way to monitor fatigue in real time. Traditional methods require workers to wear uncomfortable sensors (ECG patches, EMG electrodes, IMU devices) that are impractical on a busy production floor.</p>
 
 <p>Vision-based alternatives — using cameras to track movement — exist, but they typically require large, computationally heavy AI models that are too slow and too expensive to run on the kind of edge hardware found in real factories. There is a clear need for a lightweight, camera-only system that can detect fatigue accurately without disrupting work.</p>
 
-<h2 id="solution">Our Solution</h2>
+<h2 id="solution">Research Approach</h2>
 
 <p>We developed <strong>LightPose</strong>, a lightweight AI framework that estimates a worker’s full 3D body pose from a standard camera feed and uses that pose data to detect signs of fatigue — all in real time, with no wearable sensors.</p>
 

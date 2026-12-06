@@ -25,6 +25,7 @@
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
+<link rel="stylesheet" href="../../assets/css/project-structure.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
@@ -68,7 +69,7 @@
 
     <!-- PROJECT CONTENT -->
     <main id="main-content" class="project-content">
-      <div class="project-content__container">
+      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read papers</a></nav>
         <!-- FEATURED IMAGE -->
         <div class="project-content__image">
           <img src="images/trust/hero.png.display.webp" alt="Overview of the mutual trust framework integrating human and robotic digital twins" decoding="async">
@@ -84,13 +85,13 @@
 
 
         <div class="project-prose">
-          <h2 id="problem">The Problem</h2>
+          <h2 id="problem">Overview</h2>
 
 <p>As robots become more capable teammates in factories and workplaces, trust becomes the foundation of safe and effective collaboration. But most research on human-robot trust only asks one question: does the human trust the robot? It rarely asks the equally important question: does the robot trust the human?</p>
 
 <p>In reality, human behavior is unpredictable. Fatigue, distraction, unfamiliarity with the system, or unclear intentions can all make a human collaborator less reliable — and a robot that can’t detect these changes will make poor decisions, leading to errors, near misses, or inefficiency. A truly effective human-robot team requires trust to flow in both directions, and to adapt in real time as conditions change on both sides.</p>
 
-<h2 id="solution">Our Solution</h2>
+<h2 id="solution">Research Approach</h2>
 
 <p>We developed a <strong>mutual trust framework</strong> that uses Digital Twins of both the human and the robot to monitor, model, and maintain trust from both perspectives simultaneously.</p>
 

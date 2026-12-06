@@ -22,6 +22,9 @@
   <style>.project-content__image figcaption { padding: 0.75rem 1rem; color: #64748b; background: #f8fafc; font-size: 0.85rem; text-align: center; }</style>
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
+<link rel="stylesheet" href="../../assets/css/project-structure.css" />
+<meta name="analytics-measurement-id" content="" />
+<meta name="analytics-project-id" content="screw-detection-localization" />
 </head>
   <body>
     <!-- NAVIGATION -->
@@ -54,16 +57,16 @@
         <p class="project-hero__author">Research by <strong>Alireza Naseri</strong>, <strong>Syad Khwajazada</strong>, and <strong>Dr. Sheng Yang</strong> across two studies in <strong>The International Journal of Advanced Manufacturing Technology</strong>.</p>
       </div></section>
     <main id="main-content" class="project-content">
-      <div class="project-content__container">
+      <div class="project-content__container"><nav class="resource-quick-links" aria-label="Project resources"><a href="#publication">Read papers</a><a href="#demonstration">Watch demonstration</a></nav>
         <figure class="project-content__image">
           <img src="images/screw-detection-study.png.display.webp" alt="Faster R-CNN and YOLO detecting screws on an electric vehicle battery" decoding="async">
 
         </figure>
-        <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#authors">Authors</a><a href="#publication">Publications</a></div></nav>
+        <nav class="article-nav" aria-label="On this page"><span class="article-nav__label">On this page</span><div class="article-nav__links"><a href="#problem">Overview</a><a href="#methods">Methods</a><a href="#outcomes">Outcomes</a><a href="#gallery">Gallery</a><a href="#demonstration">Demonstration</a><a href="#publication">Publications</a><a href="#authors">Authors</a></div></nav>
         <div class="project-prose">
-          <h2 id="problem">The Problem</h2>
+          <h2 id="problem">Overview</h2>
           <p>Automated battery disassembly starts with finding the fasteners that hold a pack together. A robot must then align its tool with each screw. Reflections, changing illumination, different screw types and unfamiliar battery designs can make detection unreliable and shift the estimated screw center away from the true position.</p>
-          <h2 id="methods">Our Approach</h2>
+          <h2 id="methods">Research Approach</h2>
           <p>The detection study compares YOLOv11l and Faster R-CNN using laptop screw images and a custom EV battery screw dataset. It evaluates baseline detection, sensitivity to changes in image quality and lighting, and the effect of fine-tuning on battery-specific images.</p>
           <p>The localization study builds on detection with a coarse-to-fine pipeline. YOLO identifies a screw region, the Segment Anything Model (SAM) produces a segmentation mask, and a residual refinement network learns a correction to the mask-based center estimate. The corrected position can support more precise robotic tool alignment.</p>
           <h2 id="outcomes">Key Outcomes</h2>
@@ -79,8 +82,12 @@
               <figure class="gallery-diagram"><img loading="lazy" src="images/screw-detection-localization/refinement-example.jpg.display.webp" alt="Screw center estimates before and after refinement compared with the ground truth" decoding="async"><figcaption>Localization study, Fig. 4: the SAM centroid, refined center and ground-truth center on a test sample.</figcaption></figure>
             </div>
           </section>
-          <section class="project-section" id="demonstration"><h2>Demonstration</h2><p>See the screw detection and localization research in action:</p><p><a href="https://youtu.be/bYtTCJcJUSs" target="_blank" rel="noopener noreferrer">Watch the demonstration</a></p></section>
-          <section class="project-section" id="authors">
+          <section class="project-section" id="demonstration"><h2>Demonstration</h2><p>See the screw detection and localization research in action:</p><p><a href="https://youtu.be/bYtTCJcJUSs" data-resource-type="demo" data-resource-id="screw-detection-demo" data-resource-location="demonstration" target="_blank" rel="noopener noreferrer">Watch the demonstration</a></p></section>
+          <section class="project-section" id="publication"><h2>Read the Papers</h2><p>Explore the methods and results in the two research papers:</p><div class="project-publications">
+            <a href="https://doi.org/10.1007/s00170-026-19671-5" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Coarse-to-fine screw localization for robotic disassembly using residual refinement</h4><p>Alireza Naseri and Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2026</p></div><span aria-hidden="true">↗</span></a>
+            <a href="https://doi.org/10.1007/s00170-026-17984-z" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Comparative analysis of YOLO and Faster R-CNN models for EV battery screw detection</h4><p>Alireza Naseri, Syad Khwajazada and Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2026</p></div><span aria-hidden="true">↗</span></a>
+          </div></section>
+<section class="project-section" id="authors">
             <h2>About the Authors</h2>
             <p>These studies were conducted at the Department of Mechanical Engineering, University of Guelph. Syad Khwajazada is a co-author of the comparative detection study.</p>
             <div class="project-authors">
@@ -89,10 +96,6 @@
               <div class="author-card"><div class="author-card__avatar">SY</div><div><p class="author-card__name">Dr. Sheng Yang</p><a href="mailto:syang19@uoguelph.ca" class="author-card__email">syang19@uoguelph.ca</a></div></div>
             </div>
           </section>
-          <section class="project-section" id="publication"><h2>Read the Papers</h2><p>Explore the methods and results in the two research papers:</p><div class="project-publications">
-            <a href="https://doi.org/10.1007/s00170-026-19671-5" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Coarse-to-fine screw localization for robotic disassembly using residual refinement</h4><p>Alireza Naseri and Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2026</p></div><span aria-hidden="true">↗</span></a>
-            <a href="https://doi.org/10.1007/s00170-026-17984-z" class="project-publication" target="_blank" rel="noopener noreferrer"><div class="project-publication__icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div><div class="project-publication__content"><h4>Comparative analysis of YOLO and Faster R-CNN models for EV battery screw detection</h4><p>Alireza Naseri, Syad Khwajazada and Sheng Yang · The International Journal of Advanced Manufacturing Technology, 2026</p></div><span aria-hidden="true">↗</span></a>
-          </div></section>
         </div>
       </div>
     </main>
@@ -137,5 +140,6 @@
     </footer>
 
     <script src="js/main.js"></script>
-  </body>
+  <script src="../../assets/js/resource-tracking.js"></script>
+</body>
 </html>

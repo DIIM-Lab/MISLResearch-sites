@@ -1,0 +1,6 @@
+﻿/* Shared resource shortcuts for project pages. */
+.resource-quick-links { display:flex; flex-wrap:wrap; gap:.65rem; margin:0 0 2rem; }
+.resource-quick-links a { display:inline-flex; align-items:center; min-height:44px; padding:.65rem 1rem; border:1px solid #bad6e3; border-radius:8px; color:#08668b; background:#f4fafc; font-weight:700; font-size:.9rem; text-decoration:none; }
+.resource-quick-links a:hover { background:#e5f5fa; }
+.resource-quick-links a:focus-visible { outline:3px solid #08769c; outline-offset:4px; }
+@media(max-width:600px) { .resource-quick-links a { flex:1 1 auto; justify-content:center; } }

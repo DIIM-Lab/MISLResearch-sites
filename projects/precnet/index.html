@@ -25,6 +25,7 @@
 
   <style>.project-hub-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; } .project-hub-links a { color: #08769c; font-weight: 700; text-decoration: none; } .project-hub-links a:hover { text-decoration: underline; } .project-hub-links a:focus-visible { outline: 3px solid #08769c; outline-offset: 4px; } .project-hero__container > .project-hub-links { margin-bottom: 1.5rem; } .project-hub-links--bottom { max-width: 1200px; margin: 0 auto; padding: 1.5rem 2rem; } @media (max-width: 768px) { .project-hub-links--bottom { padding: 1rem 1.5rem; } }</style>
 <link rel="stylesheet" href="../../assets/css/mobile.css" />
+<link rel="stylesheet" href="../../assets/css/project-structure.css" />
 </head>
   <body>
     <!-- NAVIGATION -->
@@ -84,13 +85,13 @@
 
 
         <div class="project-prose">
-          <h2 id="problem">The Problem</h2>
+          <h2 id="problem">Overview</h2>
 
 <p>Detecting fatigue and drowsiness from eye movement is one of the most promising approaches for driver safety, factory monitoring, and human-computer interaction. The most widely used tool for this is the Eye Aspect Ratio (EAR) — a simple calculation of how open or closed the eye is based on facial landmark points detected by a camera.</p>
 
 <p>The problem is that EAR is fragile. The moment a person turns their head, blinks during a glare, or is recorded under poor lighting, the facial landmark detection becomes unreliable — and EAR gives a completely wrong reading. A closed eye can appear open, and a blink can be missed entirely. In safety-critical applications like driver drowsiness detection, these errors can have serious consequences.</p>
 
-<h2 id="solution">Our Solution</h2>
+<h2 id="solution">Research Approach</h2>
 
 <p>We developed <strong>PRECNet</strong> (Phase-Reliability EAR Correction Network), a system that continuously asks: “can I trust the EAR reading right now?” — and if not, intelligently corrects it using what a blink should look like based on learned patterns.</p>
 
