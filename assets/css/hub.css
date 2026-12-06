@@ -61,3 +61,8 @@ html { scroll-padding-top: 90px; }
 .footer__applications-title { color: #fff; font-size: .9rem; font-weight: 700; }
 .footer__applications .footer__links { flex-wrap: wrap; gap: .75rem 1.5rem; }
 @media (max-width: 768px) { .footer__navigation { flex-direction: column; align-items: center; gap: 1.5rem; } .footer__applications { align-items: center; } }
+
+/* Keep footer navigation readable across screen sizes. */
+.footer__navigation { flex-direction: column; gap: 1.5rem; }
+.footer__applications .footer__links { flex-direction: column; align-items: flex-start; gap: .65rem; }
+@media (max-width: 768px) { .footer__applications .footer__links { align-items: center; } }
