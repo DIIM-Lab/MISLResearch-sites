@@ -69,3 +69,5 @@ html { scroll-padding-top: 90px; }
 
 .footer__logo { flex-wrap: wrap; justify-content: center; }
 .footer__lab-name { color: #fff; font-size: 1.05rem; font-weight: 600; white-space: nowrap; }
+
+.footer__applications .footer__links { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
