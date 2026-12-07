@@ -11,10 +11,25 @@
   .project-prose table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .project-publication { min-width: 0; }
   .footer__lab-name { white-space: normal; }
+  .project-hero__summary, .project-hero__author, .project-section,
+  .project-publication__content, .hub-card p, .hub-contact__details {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .project-gallery { grid-template-columns: minmax(0, 1fr); }
+  .gallery-diagram { padding: .75rem; }
+  .article-nav__links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .author-card { min-width: 0; }
+  .author-card__email { overflow-wrap: anywhere; }
+  .footer__logo { flex-wrap: wrap; justify-content: center; }
 }
 @media (max-width: 380px) {
   .am-theme summary, .project-accordion summary { gap: 8px; font-size: 1.05rem; }
   .am-theme__meta, .project-accordion__meta { gap: 6px; }
+  .am-theme summary, .project-accordion summary { padding-inline: 14px; }
+  .am-body { padding-inline: 14px; }
+  .project-accordion .hub-grid { padding-inline: 12px; }
+  .hub-research { padding-inline: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
