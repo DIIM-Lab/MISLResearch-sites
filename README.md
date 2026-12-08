@@ -3,13 +3,15 @@
 A static research site for the Manufacturing and Intelligent Systems Lab (MIS Lab), with Digital Twin, Robotics, and Additive Manufacturing hubs and their project pages. The site is served at `https://research.mislab.ca/`.
 
 - `index.html`: redirects visitors to the main MIS Lab Technologies page
-- `robotics/`, `digital-twin/`, and `additive-manufacturing/`: research hubs
+- `industry-ai/`, `robotics/`, `digital-twin/`, and `additive-manufacturing/`: research hubs
 - `projects/<project>/`: project pages, including project-specific CSS, JavaScript and images
 - `assets/`: shared styles, scripts and images; `assets/css/mobile.css` contains shared small-screen safeguards
 - `sitemap.xml` and `robots.txt`: search-engine discovery for the research pages
 - `templates/project/`: starting point for a new project page; it is excluded from the sitemap
 
 Preview locally with `py -m http.server 8000 --bind 127.0.0.1` from this folder, then open `http://127.0.0.1:8000/digital-twin/`, `http://127.0.0.1:8000/robotics/`, or `http://127.0.0.1:8000/additive-manufacturing/`. The root page redirects to the main site. Projects use shared assets as well as their local files; update these paths, inbound links, and redirects if moving a page. The original repositories remain separate; updates do not sync automatically.
+
+The Industry AI hub is available at `/industry-ai/`. Its filter checkboxes use the tag IDs in `data-tags` on each project card; tag buttons use the same IDs. Keep duplicate cards for the same project in sync, including their `data-project` identifier, so filter results count unique projects. A project must match every selected tag, including multiple selections in the same group. Without JavaScript, all project sections remain browsable.
 
 To add a project, copy `templates/project/` to `projects/<project-name>/`, replace its placeholders, and remove its noindex tag. Add a card and links from each relevant hub, including matching return links on the project page. Add its absolute URL to `sitemap.xml`, then check local links, images, navigation, and mobile and desktop layouts. Exclude redirects and templates from the sitemap.
 
